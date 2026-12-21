@@ -209,3 +209,4 @@
 {"payload": {"date": "2026-12-16", "eligible": 29, "evaluated": 518, "sector_mapping_coverage": 29}, "timestamp": "2026-12-16T21:31:14+00:00", "type": "quant_daily_pool_refreshed"}
 {"payload": {"date": "2026-12-17", "eligible": 26, "evaluated": 518, "sector_mapping_coverage": 26}, "timestamp": "2026-12-17T22:01:14+00:00", "type": "quant_daily_pool_refreshed"}
 {"payload": {"date": "2026-12-18", "eligible": 20, "evaluated": 518, "sector_mapping_coverage": 19}, "timestamp": "2026-12-18T21:30:18+00:00", "type": "quant_daily_pool_refreshed"}
+{"payload": {"date": "2026-12-21", "eligible": 25, "evaluated": 518, "sector_mapping_coverage": 24}, "timestamp": "2026-12-21T21:25:54+00:00", "type": "quant_daily_pool_refreshed"}
