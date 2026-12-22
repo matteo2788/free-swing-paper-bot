@@ -627,29 +627,26 @@
     }
   },
   "last_daily_refresh": "2026-12-21",
-  "last_paper_monitor_at": "2026-12-18T12:57:16.115738-05:00",
-  "last_scan_bar": "2026-10-13T15:15:00-04:00",
+  "last_paper_monitor_at": "2026-12-22T14:46:29.121303-05:00",
+  "last_scan_bar": "2026-12-22T14:30:00-05:00",
   "last_summary_date": "2026-12-21",
   "market_regime": {
-    "allow_new_longs": false,
-    "checked_at": "2026-12-18T12:57:16.115738-05:00",
+    "allow_new_longs": true,
+    "checked_at": "2026-12-22T14:46:29.121303-05:00",
     "metrics": {
-      "qqq_close": 673.89,
-      "qqq_ema20": 653.751274,
-      "qqq_ema20_slope_percent": -0.347592,
-      "spy_atr_expansion_ratio": 1.001842,
-      "spy_close": 725.35,
-      "spy_downside_return_percent": 5.3415,
-      "spy_ema20": 719.398235,
-      "spy_ema20_slope_percent": -1.0985,
-      "vix_close": 18.280001,
-      "vix_expansion_ratio": 0.766521,
+      "qqq_close": 667.955,
+      "qqq_ema20": 657.505228,
+      "qqq_ema20_slope_percent": 0.978494,
+      "spy_atr_expansion_ratio": 0.926375,
+      "spy_close": 727.41,
+      "spy_downside_return_percent": 1.15,
+      "spy_ema20": 721.361353,
+      "spy_ema20_slope_percent": 0.034841,
+      "vix_close": 17.469999,
+      "vix_expansion_ratio": 0.778451,
       "volatility_expanding_down": false
     },
-    "reasons": [
-      "spy_20ema_slope_nonpositive",
-      "qqq_20ema_slope_nonpositive"
-    ]
+    "reasons": []
   },
   "paper_account_model_version": 2,
   "paper_account_reset_at": "2026-08-12T14:17:29+00:00",
@@ -1146,8 +1143,8 @@
       "updated_at": "2026-09-04T12:15:00-04:00"
     },
     "AKAM": {
-      "alpha_score": 31.17,
-      "composite_z": -0.491,
+      "alpha_score": 40.759,
+      "composite_z": -0.2338,
       "factor_breakdown": {
         "gamma": {
           "raw": null,
@@ -1156,22 +1153,22 @@
           "z": null
         },
         "relative_strength": {
-          "raw": 4.830985,
+          "raw": 13.410137,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": -0.2076
+          "z": 0.3438
         },
         "volatility": {
-          "raw": 0.0,
+          "raw": 0.047841,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": -0.8014
+          "z": -0.9855
         },
         "volume": {
-          "raw": -0.234178,
+          "raw": -0.155522,
           "status": "CONFIRMED",
           "weight": 0.2,
-          "z": -0.4506
+          "z": 0.0275
         }
       },
       "gates": {
@@ -1180,9 +1177,9 @@
         "volatility_transition": false,
         "volume_absorption": false
       },
-      "score": 31,
+      "score": 41,
       "tier": null,
-      "updated_at": "2026-09-24T13:15:00-04:00"
+      "updated_at": "2026-12-22T14:30:00-05:00"
     },
     "ALB": {
       "alpha_score": 80.834,
@@ -1548,8 +1545,8 @@
       "updated_at": "2026-08-14T15:15:00-04:00"
     },
     "ANET": {
-      "alpha_score": 58.412,
-      "composite_z": 0.2124,
+      "alpha_score": 85.973,
+      "composite_z": 1.0791,
       "factor_breakdown": {
         "gamma": {
           "raw": null,
@@ -1558,22 +1555,22 @@
           "z": null
         },
         "relative_strength": {
-          "raw": 4.963256,
+          "raw": 18.173828,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": -0.3498
+          "z": 0.8493
         },
         "volatility": {
-          "raw": 1.608719,
+          "raw": 1.142649,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": 0.6474
+          "z": 0.8017
         },
         "volume": {
-          "raw": 0.397288,
+          "raw": 0.568762,
           "status": "CONFIRMED",
           "weight": 0.2,
-          "z": 0.4035
+          "z": 1.8399
         }
       },
       "gates": {
@@ -1582,9 +1579,9 @@
         "volatility_transition": false,
         "volume_absorption": false
       },
-      "score": 58,
-      "tier": null,
-      "updated_at": "2026-10-13T15:15:00-04:00"
+      "score": 86,
+      "tier": "B",
+      "updated_at": "2026-12-22T14:30:00-05:00"
     },
     "APA": {
       "alpha_score": 67.412,
@@ -1664,6 +1661,45 @@
       "tier": null,
       "updated_at": "2026-08-20T13:30:00-04:00"
     },
+    "APP": {
+      "alpha_score": 44.753,
+      "composite_z": -0.1319,
+      "factor_breakdown": {
+        "gamma": {
+          "raw": null,
+          "status": "UNAVAILABLE",
+          "weight": 0.2,
+          "z": null
+        },
+        "relative_strength": {
+          "raw": 18.134868,
+          "status": "CONFIRMED",
+          "weight": 0.3,
+          "z": 0.8452
+        },
+        "volatility": {
+          "raw": 0.0,
+          "status": "CONFIRMED",
+          "weight": 0.3,
+          "z": -1.0636
+        },
+        "volume": {
+          "raw": -0.246441,
+          "status": "CONFIRMED",
+          "weight": 0.2,
+          "z": -0.2
+        }
+      },
+      "gates": {
+        "gamma_positive_when_available": true,
+        "relative_strength": false,
+        "volatility_transition": false,
+        "volume_absorption": false
+      },
+      "score": 45,
+      "tier": null,
+      "updated_at": "2026-12-22T14:30:00-05:00"
+    },
     "ARE": {
       "alpha_score": 30.636,
       "composite_z": -0.5062,
@@ -1741,6 +1777,45 @@
       "score": 26,
       "tier": null,
       "updated_at": "2026-08-21T15:30:00-04:00"
+    },
+    "AXON": {
+      "alpha_score": 64.697,
+      "composite_z": 0.3772,
+      "factor_breakdown": {
+        "gamma": {
+          "raw": null,
+          "status": "UNAVAILABLE",
+          "weight": 0.2,
+          "z": null
+        },
+        "relative_strength": {
+          "raw": 28.660832,
+          "status": "CONFIRMED",
+          "weight": 0.3,
+          "z": 1.9622
+        },
+        "volatility": {
+          "raw": 0.0,
+          "status": "CONFIRMED",
+          "weight": 0.3,
+          "z": -1.0636
+        },
+        "volume": {
+          "raw": -0.102236,
+          "status": "CONFIRMED",
+          "weight": 0.2,
+          "z": 0.1608
+        }
+      },
+      "gates": {
+        "gamma_positive_when_available": true,
+        "relative_strength": true,
+        "volatility_transition": false,
+        "volume_absorption": false
+      },
+      "score": 65,
+      "tier": "B",
+      "updated_at": "2026-12-22T14:30:00-05:00"
     },
     "BA": {
       "alpha_score": 32.644,
@@ -2662,8 +2737,8 @@
       "updated_at": "2026-09-04T12:15:00-04:00"
     },
     "CHTR": {
-      "alpha_score": 31.813,
-      "composite_z": -0.4729,
+      "alpha_score": 54.629,
+      "composite_z": 0.1163,
       "factor_breakdown": {
         "gamma": {
           "raw": null,
@@ -2672,22 +2747,22 @@
           "z": null
         },
         "relative_strength": {
-          "raw": 7.46961,
+          "raw": 7.518274,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": 0.1765
+          "z": -0.2814
         },
         "volatility": {
-          "raw": 0.0,
+          "raw": 0.10856,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": -0.8079
+          "z": -0.8864
         },
         "volume": {
-          "raw": -1.13854,
+          "raw": 0.719409,
           "status": "CONFIRMED",
           "weight": 0.2,
-          "z": -0.9446
+          "z": 2.2168
         }
       },
       "gates": {
@@ -2696,9 +2771,9 @@
         "volatility_transition": false,
         "volume_absorption": false
       },
-      "score": 32,
+      "score": 55,
       "tier": null,
-      "updated_at": "2026-08-17T15:30:00-04:00"
+      "updated_at": "2026-12-22T14:30:00-05:00"
     },
     "CLX": {
       "alpha_score": 53.207,
@@ -2740,8 +2815,8 @@
       "updated_at": "2026-08-21T15:30:00-04:00"
     },
     "CMCSA": {
-      "alpha_score": 20.327,
-      "composite_z": -0.83,
+      "alpha_score": 61.815,
+      "composite_z": 0.3006,
       "factor_breakdown": {
         "gamma": {
           "raw": null,
@@ -2750,22 +2825,22 @@
           "z": null
         },
         "relative_strength": {
-          "raw": 3.220064,
+          "raw": -7.627887,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": -0.4563
+          "z": -1.8886
         },
         "volatility": {
-          "raw": 0.0,
+          "raw": 1.410988,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": -1.2707
+          "z": 1.2397
         },
         "volume": {
-          "raw": -0.455755,
+          "raw": 0.703017,
           "status": "CONFIRMED",
           "weight": 0.2,
-          "z": -0.7295
+          "z": 2.1758
         }
       },
       "gates": {
@@ -2774,9 +2849,9 @@
         "volatility_transition": false,
         "volume_absorption": false
       },
-      "score": 20,
-      "tier": null,
-      "updated_at": "2026-09-02T15:15:00-04:00"
+      "score": 62,
+      "tier": "B",
+      "updated_at": "2026-12-22T14:30:00-05:00"
     },
     "CME": {
       "alpha_score": 25.425,
@@ -3052,8 +3127,8 @@
       "updated_at": "2026-09-08T15:15:00-04:00"
     },
     "CPRT": {
-      "alpha_score": 78.862,
-      "composite_z": 0.8016,
+      "alpha_score": 36.788,
+      "composite_z": -0.3375,
       "factor_breakdown": {
         "gamma": {
           "raw": null,
@@ -3062,33 +3137,33 @@
           "z": null
         },
         "relative_strength": {
-          "raw": 23.727298,
+          "raw": 0.110735,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": 2.7778
+          "z": -1.0674
         },
         "volatility": {
-          "raw": 0.0,
+          "raw": 0.997164,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": -0.96
+          "z": 0.5642
         },
         "volume": {
-          "raw": 0.946022,
+          "raw": -0.4043,
           "status": "CONFIRMED",
           "weight": 0.2,
-          "z": 0.4799
+          "z": -0.595
         }
       },
       "gates": {
         "gamma_positive_when_available": true,
-        "relative_strength": true,
+        "relative_strength": false,
         "volatility_transition": false,
         "volume_absorption": false
       },
-      "score": 79,
-      "tier": "B",
-      "updated_at": "2026-08-21T15:30:00-04:00"
+      "score": 37,
+      "tier": null,
+      "updated_at": "2026-12-22T14:30:00-05:00"
     },
     "CRL": {
       "alpha_score": 23.671,
@@ -3208,8 +3283,8 @@
       "updated_at": "2026-10-09T14:15:00-04:00"
     },
     "CSCO": {
-      "alpha_score": 39.375,
-      "composite_z": -0.2696,
+      "alpha_score": 39.352,
+      "composite_z": -0.2701,
       "factor_breakdown": {
         "gamma": {
           "raw": null,
@@ -3218,22 +3293,22 @@
           "z": null
         },
         "relative_strength": {
-          "raw": 1.375101,
+          "raw": 16.203941,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": -0.9365
+          "z": 0.6403
         },
         "volatility": {
-          "raw": 0.671863,
+          "raw": 0.0,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": -0.388
+          "z": -1.0636
         },
         "volume": {
-          "raw": 0.786059,
+          "raw": -0.344596,
           "status": "CONFIRMED",
           "weight": 0.2,
-          "z": 0.9085
+          "z": -0.4456
         }
       },
       "gates": {
@@ -3244,7 +3319,7 @@
       },
       "score": 39,
       "tier": null,
-      "updated_at": "2026-10-13T15:15:00-04:00"
+      "updated_at": "2026-12-22T14:30:00-05:00"
     },
     "CSGP": {
       "alpha_score": 17.376,
@@ -3920,8 +3995,8 @@
       "updated_at": "2026-08-10T14:45:00-04:00"
     },
     "DRI": {
-      "alpha_score": 75.209,
-      "composite_z": 0.6811,
+      "alpha_score": 40.583,
+      "composite_z": -0.2383,
       "factor_breakdown": {
         "gamma": {
           "raw": null,
@@ -3930,22 +4005,22 @@
           "z": null
         },
         "relative_strength": {
-          "raw": 2.002451,
+          "raw": 2.395313,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": -0.761
+          "z": -0.825
         },
         "volatility": {
-          "raw": 1.876953,
+          "raw": 0.912837,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": 2.0918
+          "z": 0.4265
         },
         "volume": {
-          "raw": 1.199921,
+          "raw": -0.308562,
           "status": "CONFIRMED",
           "weight": 0.2,
-          "z": 0.7282
+          "z": -0.3555
         }
       },
       "gates": {
@@ -3954,9 +4029,9 @@
         "volatility_transition": false,
         "volume_absorption": false
       },
-      "score": 75,
-      "tier": "B",
-      "updated_at": "2026-08-21T15:30:00-04:00"
+      "score": 41,
+      "tier": null,
+      "updated_at": "2026-12-22T14:30:00-05:00"
     },
     "DXCM": {
       "alpha_score": 23.643,
@@ -4477,6 +4552,45 @@
       "tier": null,
       "updated_at": "2026-08-17T15:30:00-04:00"
     },
+    "FFIV": {
+      "alpha_score": 66.925,
+      "composite_z": 0.4379,
+      "factor_breakdown": {
+        "gamma": {
+          "raw": null,
+          "status": "UNAVAILABLE",
+          "weight": 0.2,
+          "z": null
+        },
+        "relative_strength": {
+          "raw": 20.538337,
+          "status": "CONFIRMED",
+          "weight": 0.3,
+          "z": 1.1002
+        },
+        "volatility": {
+          "raw": 0.8,
+          "status": "CONFIRMED",
+          "weight": 0.3,
+          "z": 0.2423
+        },
+        "volume": {
+          "raw": -0.271402,
+          "status": "CONFIRMED",
+          "weight": 0.2,
+          "z": -0.2625
+        }
+      },
+      "gates": {
+        "gamma_positive_when_available": true,
+        "relative_strength": false,
+        "volatility_transition": false,
+        "volume_absorption": false
+      },
+      "score": 67,
+      "tier": "B",
+      "updated_at": "2026-12-22T14:30:00-05:00"
+    },
     "FOX": {
       "alpha_score": 42.165,
       "composite_z": -0.1977,
@@ -4568,8 +4682,8 @@
       "updated_at": "2026-08-11T15:00:00-04:00"
     },
     "FTNT": {
-      "alpha_score": 25.802,
-      "composite_z": -0.6495,
+      "alpha_score": 57.624,
+      "composite_z": 0.1923,
       "factor_breakdown": {
         "gamma": {
           "raw": null,
@@ -4578,22 +4692,22 @@
           "z": null
         },
         "relative_strength": {
-          "raw": 6.93896,
+          "raw": 24.69127,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": -0.0268
+          "z": 1.5409
         },
         "volatility": {
-          "raw": 0.0,
+          "raw": 0.212213,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": -1.1305
+          "z": -0.7172
         },
         "volume": {
-          "raw": -0.576949,
+          "raw": -0.352936,
           "status": "CONFIRMED",
           "weight": 0.2,
-          "z": -0.862
+          "z": -0.4665
         }
       },
       "gates": {
@@ -4602,9 +4716,9 @@
         "volatility_transition": false,
         "volume_absorption": false
       },
-      "score": 26,
+      "score": 58,
       "tier": null,
-      "updated_at": "2026-10-13T15:15:00-04:00"
+      "updated_at": "2026-12-22T14:30:00-05:00"
     },
     "GD": {
       "alpha_score": 33.598,
@@ -4734,6 +4848,45 @@
       "score": 43,
       "tier": null,
       "updated_at": "2026-08-21T15:30:00-04:00"
+    },
+    "GEN": {
+      "alpha_score": 33.593,
+      "composite_z": -0.4236,
+      "factor_breakdown": {
+        "gamma": {
+          "raw": null,
+          "status": "UNAVAILABLE",
+          "weight": 0.2,
+          "z": null
+        },
+        "relative_strength": {
+          "raw": -4.292332,
+          "status": "CONFIRMED",
+          "weight": 0.3,
+          "z": -1.5347
+        },
+        "volatility": {
+          "raw": 1.005751,
+          "status": "CONFIRMED",
+          "weight": 0.3,
+          "z": 0.5782
+        },
+        "volume": {
+          "raw": -0.270286,
+          "status": "CONFIRMED",
+          "weight": 0.2,
+          "z": -0.2597
+        }
+      },
+      "gates": {
+        "gamma_positive_when_available": true,
+        "relative_strength": false,
+        "volatility_transition": false,
+        "volume_absorption": false
+      },
+      "score": 34,
+      "tier": null,
+      "updated_at": "2026-12-22T14:30:00-05:00"
     },
     "GILD": {
       "alpha_score": 25.821,
@@ -5344,6 +5497,45 @@
       "tier": null,
       "updated_at": "2026-10-13T15:15:00-04:00"
     },
+    "IBM": {
+      "alpha_score": 21.509,
+      "composite_z": -0.7889,
+      "factor_breakdown": {
+        "gamma": {
+          "raw": null,
+          "status": "UNAVAILABLE",
+          "weight": 0.2,
+          "z": null
+        },
+        "relative_strength": {
+          "raw": 3.089184,
+          "status": "CONFIRMED",
+          "weight": 0.3,
+          "z": -0.7514
+        },
+        "volatility": {
+          "raw": 0.0,
+          "status": "CONFIRMED",
+          "weight": 0.3,
+          "z": -1.0636
+        },
+        "volume": {
+          "raw": -0.339601,
+          "status": "CONFIRMED",
+          "weight": 0.2,
+          "z": -0.4331
+        }
+      },
+      "gates": {
+        "gamma_positive_when_available": true,
+        "relative_strength": false,
+        "volatility_transition": false,
+        "volume_absorption": false
+      },
+      "score": 22,
+      "tier": null,
+      "updated_at": "2026-12-22T14:30:00-05:00"
+    },
     "ICE": {
       "alpha_score": 37.045,
       "composite_z": -0.3307,
@@ -5668,6 +5860,45 @@
       "tier": "B",
       "updated_at": "2026-10-13T15:15:00-04:00"
     },
+    "IRM": {
+      "alpha_score": 53.801,
+      "composite_z": 0.0954,
+      "factor_breakdown": {
+        "gamma": {
+          "raw": null,
+          "status": "UNAVAILABLE",
+          "weight": 0.2,
+          "z": null
+        },
+        "relative_strength": {
+          "raw": 7.698641,
+          "status": "CONFIRMED",
+          "weight": 0.3,
+          "z": -0.2622
+        },
+        "volatility": {
+          "raw": 1.256138,
+          "status": "CONFIRMED",
+          "weight": 0.3,
+          "z": 0.987
+        },
+        "volume": {
+          "raw": -0.448408,
+          "status": "CONFIRMED",
+          "weight": 0.2,
+          "z": -0.7054
+        }
+      },
+      "gates": {
+        "gamma_positive_when_available": true,
+        "relative_strength": false,
+        "volatility_transition": false,
+        "volume_absorption": false
+      },
+      "score": 54,
+      "tier": null,
+      "updated_at": "2026-12-22T14:30:00-05:00"
+    },
     "IT": {
       "alpha_score": 84.889,
       "composite_z": 1.0317,
@@ -5757,6 +5988,45 @@
       "score": 84,
       "tier": "B",
       "updated_at": "2026-09-04T12:15:00-04:00"
+    },
+    "JBL": {
+      "alpha_score": 53.078,
+      "composite_z": 0.0772,
+      "factor_breakdown": {
+        "gamma": {
+          "raw": null,
+          "status": "UNAVAILABLE",
+          "weight": 0.2,
+          "z": null
+        },
+        "relative_strength": {
+          "raw": 24.096398,
+          "status": "CONFIRMED",
+          "weight": 0.3,
+          "z": 1.4778
+        },
+        "volatility": {
+          "raw": 0.0,
+          "status": "CONFIRMED",
+          "weight": 0.3,
+          "z": -1.0636
+        },
+        "volume": {
+          "raw": -0.29133,
+          "status": "CONFIRMED",
+          "weight": 0.2,
+          "z": -0.3124
+        }
+      },
+      "gates": {
+        "gamma_positive_when_available": true,
+        "relative_strength": false,
+        "volatility_transition": false,
+        "volume_absorption": false
+      },
+      "score": 53,
+      "tier": null,
+      "updated_at": "2026-12-22T14:30:00-05:00"
     },
     "JCI": {
       "alpha_score": 78.185,
@@ -6444,8 +6714,8 @@
       "updated_at": "2026-08-19T15:30:00-04:00"
     },
     "META": {
-      "alpha_score": 41.304,
-      "composite_z": -0.2197,
+      "alpha_score": 51.806,
+      "composite_z": 0.0453,
       "factor_breakdown": {
         "gamma": {
           "raw": null,
@@ -6454,22 +6724,22 @@
           "z": null
         },
         "relative_strength": {
-          "raw": 7.527376,
+          "raw": 8.688553,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": 0.0694
+          "z": -0.1572
         },
         "volatility": {
-          "raw": 0.334456,
+          "raw": 0.756095,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": -0.7609
+          "z": 0.1707
         },
         "volume": {
-          "raw": 0.208424,
+          "raw": -0.102203,
           "status": "CONFIRMED",
           "weight": 0.2,
-          "z": 0.1582
+          "z": 0.1609
         }
       },
       "gates": {
@@ -6478,9 +6748,9 @@
         "volatility_transition": false,
         "volume_absorption": false
       },
-      "score": 41,
+      "score": 52,
       "tier": null,
-      "updated_at": "2026-10-13T15:15:00-04:00"
+      "updated_at": "2026-12-22T14:30:00-05:00"
     },
     "MKC": {
       "alpha_score": 21.13,
@@ -6806,6 +7076,45 @@
       "tier": null,
       "updated_at": "2026-10-13T15:15:00-04:00"
     },
+    "NCLH": {
+      "alpha_score": 38.052,
+      "composite_z": -0.3041,
+      "factor_breakdown": {
+        "gamma": {
+          "raw": null,
+          "status": "UNAVAILABLE",
+          "weight": 0.2,
+          "z": null
+        },
+        "relative_strength": {
+          "raw": 9.902577,
+          "status": "CONFIRMED",
+          "weight": 0.3,
+          "z": -0.0284
+        },
+        "volatility": {
+          "raw": 0.0,
+          "status": "CONFIRMED",
+          "weight": 0.3,
+          "z": -1.0636
+        },
+        "volume": {
+          "raw": 0.001917,
+          "status": "CONFIRMED",
+          "weight": 0.2,
+          "z": 0.4214
+        }
+      },
+      "gates": {
+        "gamma_positive_when_available": true,
+        "relative_strength": false,
+        "volatility_transition": false,
+        "volume_absorption": false
+      },
+      "score": 38,
+      "tier": null,
+      "updated_at": "2026-12-22T14:30:00-05:00"
+    },
     "NDAQ": {
       "alpha_score": 36.932,
       "composite_z": -0.3337,
@@ -6968,8 +7277,8 @@
       "updated_at": "2026-08-07T15:30:00-04:00"
     },
     "NTAP": {
-      "alpha_score": 61.022,
-      "composite_z": 0.2799,
+      "alpha_score": 70.332,
+      "composite_z": 0.534,
       "factor_breakdown": {
         "gamma": {
           "raw": null,
@@ -6978,22 +7287,22 @@
           "z": null
         },
         "relative_strength": {
-          "raw": 14.819954,
+          "raw": 11.494986,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": 1.2619
+          "z": 0.1406
         },
         "volatility": {
-          "raw": 0.0,
+          "raw": 2.073207,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": -1.1305
+          "z": 2.3208
         },
         "volume": {
-          "raw": 0.796805,
+          "raw": -0.788431,
           "status": "CONFIRMED",
           "weight": 0.2,
-          "z": 0.9225
+          "z": -1.5563
         }
       },
       "gates": {
@@ -7002,9 +7311,9 @@
         "volatility_transition": false,
         "volume_absorption": false
       },
-      "score": 61,
+      "score": 70,
       "tier": "B",
-      "updated_at": "2026-10-13T15:15:00-04:00"
+      "updated_at": "2026-12-22T14:30:00-05:00"
     },
     "NTRS": {
       "alpha_score": 24.406,
@@ -7397,8 +7706,8 @@
       "updated_at": "2026-10-13T15:15:00-04:00"
     },
     "PANW": {
-      "alpha_score": 33.069,
-      "composite_z": -0.438,
+      "alpha_score": 51.195,
+      "composite_z": 0.03,
       "factor_breakdown": {
         "gamma": {
           "raw": null,
@@ -7407,22 +7716,22 @@
           "z": null
         },
         "relative_strength": {
-          "raw": 2.204029,
+          "raw": 17.592016,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": -0.4988
+          "z": 0.7876
         },
         "volatility": {
-          "raw": 0.266674,
+          "raw": 0.330646,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": -0.4238
+          "z": -0.5238
         },
         "volume": {
-          "raw": -0.63187,
+          "raw": -0.276716,
           "status": "CONFIRMED",
           "weight": 0.2,
-          "z": -0.3681
+          "z": -0.2758
         }
       },
       "gates": {
@@ -7431,9 +7740,9 @@
         "volatility_transition": false,
         "volume_absorption": false
       },
-      "score": 33,
+      "score": 51,
       "tier": null,
-      "updated_at": "2026-08-19T15:30:00-04:00"
+      "updated_at": "2026-12-22T14:30:00-05:00"
     },
     "PAYX": {
       "alpha_score": 45.646,
@@ -7475,8 +7784,8 @@
       "updated_at": "2026-09-04T12:15:00-04:00"
     },
     "PCG": {
-      "alpha_score": 46.667,
-      "composite_z": -0.0836,
+      "alpha_score": 31.181,
+      "composite_z": -0.4907,
       "factor_breakdown": {
         "gamma": {
           "raw": null,
@@ -7485,22 +7794,22 @@
           "z": null
         },
         "relative_strength": {
-          "raw": 5.555255,
+          "raw": 3.208594,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": -0.1823
+          "z": -0.7387
         },
         "volatility": {
-          "raw": 0.902295,
+          "raw": 0.750573,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": 0.507
+          "z": 0.1617
         },
         "volume": {
-          "raw": -0.385238,
+          "raw": -0.605065,
           "status": "CONFIRMED",
           "weight": 0.2,
-          "z": -0.8217
+          "z": -1.0974
         }
       },
       "gates": {
@@ -7509,9 +7818,9 @@
         "volatility_transition": false,
         "volume_absorption": false
       },
-      "score": 47,
+      "score": 31,
       "tier": null,
-      "updated_at": "2026-08-21T15:30:00-04:00"
+      "updated_at": "2026-12-22T14:30:00-05:00"
     },
     "PEG": {
       "alpha_score": 52.2,
@@ -7994,16 +8303,43 @@
       "updated_at": "2026-09-25T13:15:00-04:00"
     },
     "QQQ": {
-      "factors": {
-        "clean_structure": 0,
-        "momentum": 14,
-        "price_structure": 0,
-        "relative_volume": 0,
-        "vwap": 6
+      "alpha_score": 43.355,
+      "composite_z": -0.1673,
+      "factor_breakdown": {
+        "gamma": {
+          "raw": null,
+          "status": "UNAVAILABLE",
+          "weight": 0.2,
+          "z": null
+        },
+        "relative_strength": {
+          "raw": 3.908448,
+          "status": "CONFIRMED",
+          "weight": 0.3,
+          "z": -0.6644
+        },
+        "volatility": {
+          "raw": 0.323448,
+          "status": "CONFIRMED",
+          "weight": 0.3,
+          "z": -0.5356
+        },
+        "volume": {
+          "raw": 0.285334,
+          "status": "CONFIRMED",
+          "weight": 0.2,
+          "z": 1.1306
+        }
       },
-      "score": 20,
+      "gates": {
+        "gamma_positive_when_available": true,
+        "relative_strength": false,
+        "volatility_transition": false,
+        "volume_absorption": false
+      },
+      "score": 43,
       "tier": null,
-      "updated_at": "2026-08-10T14:45:00-04:00"
+      "updated_at": "2026-12-22T14:30:00-05:00"
     },
     "RCL": {
       "alpha_score": 59.965,
@@ -8043,6 +8379,45 @@
       "score": 60,
       "tier": null,
       "updated_at": "2026-10-13T15:15:00-04:00"
+    },
+    "RDDT": {
+      "alpha_score": 37.522,
+      "composite_z": -0.3181,
+      "factor_breakdown": {
+        "gamma": {
+          "raw": null,
+          "status": "UNAVAILABLE",
+          "weight": 0.2,
+          "z": null
+        },
+        "relative_strength": {
+          "raw": 16.212881,
+          "status": "CONFIRMED",
+          "weight": 0.3,
+          "z": 0.6413
+        },
+        "volatility": {
+          "raw": 0.0,
+          "status": "CONFIRMED",
+          "weight": 0.3,
+          "z": -1.0636
+        },
+        "volume": {
+          "raw": -0.421772,
+          "status": "CONFIRMED",
+          "weight": 0.2,
+          "z": -0.6388
+        }
+      },
+      "gates": {
+        "gamma_positive_when_available": true,
+        "relative_strength": false,
+        "volatility_transition": false,
+        "volume_absorption": false
+      },
+      "score": 38,
+      "tier": null,
+      "updated_at": "2026-12-22T14:30:00-05:00"
     },
     "RF": {
       "factors": {
@@ -8418,6 +8793,45 @@
       "score": 32,
       "tier": null,
       "updated_at": "2026-09-04T12:15:00-04:00"
+    },
+    "SKYD": {
+      "alpha_score": 52.626,
+      "composite_z": 0.0659,
+      "factor_breakdown": {
+        "gamma": {
+          "raw": null,
+          "status": "UNAVAILABLE",
+          "weight": 0.2,
+          "z": null
+        },
+        "relative_strength": {
+          "raw": 12.058114,
+          "status": "CONFIRMED",
+          "weight": 0.3,
+          "z": 0.2004
+        },
+        "volatility": {
+          "raw": 1.056676,
+          "status": "CONFIRMED",
+          "weight": 0.3,
+          "z": 0.6614
+        },
+        "volume": {
+          "raw": -0.577752,
+          "status": "CONFIRMED",
+          "weight": 0.2,
+          "z": -1.0291
+        }
+      },
+      "gates": {
+        "gamma_positive_when_available": true,
+        "relative_strength": false,
+        "volatility_transition": false,
+        "volume_absorption": false
+      },
+      "score": 53,
+      "tier": null,
+      "updated_at": "2026-12-22T14:30:00-05:00"
     },
     "SLB": {
       "alpha_score": 12.637,
@@ -8861,8 +9275,8 @@
       "updated_at": "2026-08-21T15:30:00-04:00"
     },
     "TEL": {
-      "alpha_score": 17.765,
-      "composite_z": -0.9244,
+      "alpha_score": 65.938,
+      "composite_z": 0.4108,
       "factor_breakdown": {
         "gamma": {
           "raw": null,
@@ -8871,22 +9285,22 @@
           "z": null
         },
         "relative_strength": {
-          "raw": -1.843091,
+          "raw": -3.330808,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": -1.479
+          "z": -1.4326
         },
         "volatility": {
-          "raw": 0.0,
+          "raw": 1.572994,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": -0.6539
+          "z": 1.5042
         },
         "volume": {
-          "raw": -0.340573,
+          "raw": 0.447213,
           "status": "CONFIRMED",
           "weight": 0.2,
-          "z": -0.4981
+          "z": 1.5357
         }
       },
       "gates": {
@@ -8895,9 +9309,9 @@
         "volatility_transition": false,
         "volume_absorption": false
       },
-      "score": 18,
-      "tier": null,
-      "updated_at": "2026-10-08T14:45:00-04:00"
+      "score": 66,
+      "tier": "B",
+      "updated_at": "2026-12-22T14:30:00-05:00"
     },
     "TGT": {
       "alpha_score": 63.609,
@@ -8978,8 +9392,8 @@
       "updated_at": "2026-10-13T15:15:00-04:00"
     },
     "TKO": {
-      "alpha_score": 48.939,
-      "composite_z": -0.0266,
+      "alpha_score": 47.705,
+      "composite_z": -0.0576,
       "factor_breakdown": {
         "gamma": {
           "raw": null,
@@ -8988,22 +9402,22 @@
           "z": null
         },
         "relative_strength": {
-          "raw": 3.55803,
+          "raw": 1.709454,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": -0.5076
+          "z": -0.8978
         },
         "volatility": {
-          "raw": 0.8,
+          "raw": 1.530791,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": 0.3407
+          "z": 1.4353
         },
         "volume": {
-          "raw": 0.602471,
+          "raw": -0.580733,
           "status": "CONFIRMED",
           "weight": 0.2,
-          "z": 0.144
+          "z": -1.0365
         }
       },
       "gates": {
@@ -9012,9 +9426,9 @@
         "volatility_transition": false,
         "volume_absorption": false
       },
-      "score": 49,
+      "score": 48,
       "tier": null,
-      "updated_at": "2026-08-21T15:30:00-04:00"
+      "updated_at": "2026-12-22T14:30:00-05:00"
     },
     "TMO": {
       "alpha_score": 58.236,
