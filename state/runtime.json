@@ -1,10 +1,10 @@
 {
   "daily_pool": {
     "AKAM": {
-      "adx": 30.785132,
-      "atr_percent": 4.132432,
-      "avg_dollar_volume_20d": 621771103.0,
-      "avg_volume_20d": 5704944.0,
+      "adx": 31.460501,
+      "atr_percent": 3.909697,
+      "avg_dollar_volume_20d": 611365739.0,
+      "avg_volume_20d": 5524599.0,
       "checks": {
         "above_daily_ema_20": true,
         "above_daily_ema_50": true,
@@ -15,21 +15,21 @@
         "minimum_price": true,
         "positive_relative_strength": true
       },
-      "close": 118.589996,
-      "ema_fast": 109.350203,
-      "ema_slow": 103.325613,
-      "relative_20d_percent": 26.203123,
-      "relative_5d_percent": 4.231395,
-      "relative_strength_percent": 4.645552,
+      "close": 122.260002,
+      "ema_fast": 111.263863,
+      "ema_slow": 104.594278,
+      "relative_20d_percent": 27.17925,
+      "relative_5d_percent": 3.808085,
+      "relative_strength_percent": 6.879257,
       "sector": "Information Technology",
       "sector_etf": "XLK",
       "ticker": "AKAM"
     },
     "AMT": {
-      "adx": 23.615572,
-      "atr_percent": 1.87398,
-      "avg_dollar_volume_20d": 533155345.0,
-      "avg_volume_20d": 2780737.0,
+      "adx": 26.129602,
+      "atr_percent": 1.808372,
+      "avg_dollar_volume_20d": 489577632.0,
+      "avg_volume_20d": 2532256.0,
       "checks": {
         "above_daily_ema_20": true,
         "above_daily_ema_50": true,
@@ -40,21 +40,21 @@
         "minimum_price": true,
         "positive_relative_strength": true
       },
-      "close": 204.289993,
-      "ema_fast": 193.499429,
-      "ema_slow": 187.933109,
-      "relative_20d_percent": 7.685529,
-      "relative_5d_percent": 1.989047,
-      "relative_strength_percent": 3.432294,
+      "close": 201.404999,
+      "ema_fast": 195.186449,
+      "ema_slow": 189.07957,
+      "relative_20d_percent": 6.420348,
+      "relative_5d_percent": -0.943573,
+      "relative_strength_percent": 0.701962,
       "sector": "Real Estate",
       "sector_etf": "XLRE",
       "ticker": "AMT"
     },
     "ANET": {
-      "adx": 25.159602,
-      "atr_percent": 4.593544,
-      "avg_dollar_volume_20d": 1527866108.0,
-      "avg_volume_20d": 7504396.0,
+      "adx": 27.880916,
+      "atr_percent": 4.208051,
+      "avg_dollar_volume_20d": 1499397707.0,
+      "avg_volume_20d": 7214011.0,
       "checks": {
         "above_daily_ema_20": true,
         "above_daily_ema_50": true,
@@ -65,21 +65,21 @@
         "minimum_price": true,
         "positive_relative_strength": true
       },
-      "close": 234.539993,
-      "ema_fast": 207.625536,
-      "ema_slow": 197.052841,
-      "relative_20d_percent": 35.465862,
-      "relative_5d_percent": 5.512292,
-      "relative_strength_percent": 19.487842,
+      "close": 234.059998,
+      "ema_fast": 212.475189,
+      "ema_slow": 199.922285,
+      "relative_20d_percent": 25.766231,
+      "relative_5d_percent": 2.830921,
+      "relative_strength_percent": 18.115994,
       "sector": "Information Technology",
       "sector_etf": "XLK",
       "ticker": "ANET"
     },
     "APP": {
-      "adx": 30.836343,
-      "atr_percent": 4.643235,
-      "avg_dollar_volume_20d": 2470622138.0,
-      "avg_volume_20d": 5578247.0,
+      "adx": 32.421665,
+      "atr_percent": 4.375454,
+      "avg_dollar_volume_20d": 2373302950.0,
+      "avg_volume_20d": 5287001.0,
       "checks": {
         "above_daily_ema_20": true,
         "above_daily_ema_50": true,
@@ -90,21 +90,21 @@
         "minimum_price": true,
         "positive_relative_strength": true
       },
-      "close": 505.649994,
-      "ema_fast": 447.123403,
-      "ema_slow": 398.516964,
-      "relative_20d_percent": 21.430307,
-      "relative_5d_percent": 6.128197,
-      "relative_strength_percent": 10.126731,
+      "close": 494.225006,
+      "ema_fast": 456.084532,
+      "ema_slow": 406.057817,
+      "relative_20d_percent": 14.698194,
+      "relative_5d_percent": -1.05822,
+      "relative_strength_percent": 8.847725,
       "sector": "Communication Services",
       "sector_etf": "XLC",
       "ticker": "APP"
     },
     "AVGO": {
-      "adx": 21.661327,
-      "atr_percent": 4.40875,
-      "avg_dollar_volume_20d": 11940052091.0,
-      "avg_volume_20d": 33775252.0,
+      "adx": 23.562083,
+      "atr_percent": 4.114834,
+      "avg_dollar_volume_20d": 11598990236.0,
+      "avg_volume_20d": 32390378.0,
       "checks": {
         "above_daily_ema_20": true,
         "above_daily_ema_50": true,
@@ -115,21 +115,21 @@
         "minimum_price": true,
         "positive_relative_strength": true
       },
-      "close": 398.380005,
-      "ema_fast": 361.430755,
-      "ema_slow": 349.252802,
-      "relative_20d_percent": 24.85871,
-      "relative_5d_percent": 1.141203,
-      "relative_strength_percent": 18.246392,
+      "close": 399.165009,
+      "ema_fast": 368.702931,
+      "ema_slow": 353.277305,
+      "relative_20d_percent": 20.338749,
+      "relative_5d_percent": 1.204958,
+      "relative_strength_percent": 9.088298,
       "sector": "Information Technology",
       "sector_etf": "XLK",
       "ticker": "AVGO"
     },
     "AXON": {
-      "adx": 24.166221,
-      "atr_percent": 4.926263,
-      "avg_dollar_volume_20d": 572937826.0,
-      "avg_volume_20d": 1440772.0,
+      "adx": 25.129386,
+      "atr_percent": 4.859267,
+      "avg_dollar_volume_20d": 546372176.0,
+      "avg_volume_20d": 1356509.0,
       "checks": {
         "above_daily_ema_20": true,
         "above_daily_ema_50": true,
@@ -140,21 +140,21 @@
         "minimum_price": true,
         "positive_relative_strength": true
       },
-      "close": 440.529999,
-      "ema_fast": 400.123829,
-      "ema_slow": 395.121847,
-      "relative_20d_percent": 24.297855,
-      "relative_5d_percent": 2.572852,
-      "relative_strength_percent": 9.110283,
+      "close": 426.61499,
+      "ema_fast": 405.393496,
+      "ema_slow": 397.746222,
+      "relative_20d_percent": 15.046486,
+      "relative_5d_percent": -5.785172,
+      "relative_strength_percent": 3.230621,
       "sector": "Industrials",
       "sector_etf": "XLI",
       "ticker": "AXON"
     },
-    "CHTR": {
-      "adx": 51.167508,
-      "atr_percent": 4.470203,
-      "avg_dollar_volume_20d": 540561001.0,
-      "avg_volume_20d": 3238694.0,
+    "CDW": {
+      "adx": 20.379584,
+      "atr_percent": 3.409459,
+      "avg_dollar_volume_20d": 219095341.0,
+      "avg_volume_20d": 1224711.0,
       "checks": {
         "above_daily_ema_20": true,
         "above_daily_ema_50": true,
@@ -165,46 +165,21 @@
         "minimum_price": true,
         "positive_relative_strength": true
       },
-      "close": 184.470001,
-      "ema_fast": 167.645511,
-      "ema_slow": 150.564917,
-      "relative_20d_percent": 13.255547,
-      "relative_5d_percent": 0.32534,
-      "relative_strength_percent": 0.456098,
-      "sector": "Communication Services",
-      "sector_etf": "XLC",
-      "ticker": "CHTR"
-    },
-    "CPRT": {
-      "adx": 21.912139,
-      "atr_percent": 2.895272,
-      "avg_dollar_volume_20d": 479280127.0,
-      "avg_volume_20d": 15180759.0,
-      "checks": {
-        "above_daily_ema_20": true,
-        "above_daily_ema_50": true,
-        "atr_percent": true,
-        "average_dollar_volume": true,
-        "average_volume": true,
-        "daily_adx": true,
-        "minimum_price": true,
-        "positive_relative_strength": true
-      },
-      "close": 34.139999,
-      "ema_fast": 32.22828,
-      "ema_slow": 31.272953,
-      "relative_20d_percent": -1.193499,
-      "relative_5d_percent": 1.141576,
-      "relative_strength_percent": 1.633421,
-      "sector": "Industrials",
-      "sector_etf": "XLI",
-      "ticker": "CPRT"
+      "close": 188.414993,
+      "ema_fast": 179.897729,
+      "ema_slow": 170.695108,
+      "relative_20d_percent": 8.040361,
+      "relative_5d_percent": 3.799718,
+      "relative_strength_percent": 7.519476,
+      "sector": "Information Technology",
+      "sector_etf": "XLK",
+      "ticker": "CDW"
     },
     "CSCO": {
-      "adx": 41.012484,
-      "atr_percent": 3.314631,
-      "avg_dollar_volume_20d": 3714833055.0,
-      "avg_volume_20d": 31199852.0,
+      "adx": 43.954297,
+      "atr_percent": 3.093588,
+      "avg_dollar_volume_20d": 3710125182.0,
+      "avg_volume_20d": 30533643.0,
       "checks": {
         "above_daily_ema_20": true,
         "above_daily_ema_50": true,
@@ -215,21 +190,21 @@
         "minimum_price": true,
         "positive_relative_strength": true
       },
-      "close": 133.229996,
-      "ema_fast": 119.445755,
-      "ema_slow": 112.222872,
-      "relative_20d_percent": 33.878076,
-      "relative_5d_percent": 5.139787,
-      "relative_strength_percent": 9.553253,
+      "close": 135.171997,
+      "ema_fast": 122.042497,
+      "ema_slow": 113.875517,
+      "relative_20d_percent": 35.001521,
+      "relative_5d_percent": 4.153683,
+      "relative_strength_percent": 8.005613,
       "sector": "Information Technology",
       "sector_etf": "XLK",
       "ticker": "CSCO"
     },
-    "CVNA": {
-      "adx": 20.909822,
-      "atr_percent": 3.587629,
-      "avg_dollar_volume_20d": 564278886.0,
-      "avg_volume_20d": 7415642.0,
+    "DRI": {
+      "adx": 24.607279,
+      "atr_percent": 2.42169,
+      "avg_dollar_volume_20d": 275967917.0,
+      "avg_volume_20d": 1156025.0,
       "checks": {
         "above_daily_ema_20": true,
         "above_daily_ema_50": true,
@@ -240,21 +215,21 @@
         "minimum_price": true,
         "positive_relative_strength": true
       },
-      "close": 80.650002,
-      "ema_fast": 76.675351,
-      "ema_slow": 72.658227,
-      "relative_20d_percent": 17.588943,
-      "relative_5d_percent": 1.075358,
-      "relative_strength_percent": 3.369251,
+      "close": 246.979996,
+      "ema_fast": 239.210349,
+      "ema_slow": 231.98063,
+      "relative_20d_percent": 2.668147,
+      "relative_5d_percent": 1.393584,
+      "relative_strength_percent": 0.621225,
       "sector": "Consumer Discretionary",
       "sector_etf": "XLY",
-      "ticker": "CVNA"
+      "ticker": "DRI"
     },
-    "FFIV": {
-      "adx": 42.394078,
-      "atr_percent": 4.389935,
-      "avg_dollar_volume_20d": 582990813.0,
-      "avg_volume_20d": 1435252.0,
+    "ELV": {
+      "adx": 31.420202,
+      "atr_percent": 2.638465,
+      "avg_dollar_volume_20d": 596185428.0,
+      "avg_volume_20d": 1590336.0,
       "checks": {
         "above_daily_ema_20": true,
         "above_daily_ema_50": true,
@@ -265,21 +240,96 @@
         "minimum_price": true,
         "positive_relative_strength": true
       },
-      "close": 450.100006,
-      "ema_fast": 410.179184,
-      "ema_slow": 392.695946,
-      "relative_20d_percent": 34.409952,
-      "relative_5d_percent": 0.610199,
-      "relative_strength_percent": 11.002793,
+      "close": 394.584991,
+      "ema_fast": 383.563392,
+      "ema_slow": 393.309526,
+      "relative_20d_percent": 1.914026,
+      "relative_5d_percent": 2.055865,
+      "relative_strength_percent": 2.539609,
+      "sector": "Health Care",
+      "sector_etf": "XLV",
+      "ticker": "ELV"
+    },
+    "ETR": {
+      "adx": 22.623402,
+      "atr_percent": 1.746908,
+      "avg_dollar_volume_20d": 348254681.0,
+      "avg_volume_20d": 3321462.0,
+      "checks": {
+        "above_daily_ema_20": true,
+        "above_daily_ema_50": true,
+        "atr_percent": true,
+        "average_dollar_volume": true,
+        "average_volume": true,
+        "daily_adx": true,
+        "minimum_price": true,
+        "positive_relative_strength": true
+      },
+      "close": 106.75,
+      "ema_fast": 105.353629,
+      "ema_slow": 106.085121,
+      "relative_20d_percent": -1.169105,
+      "relative_5d_percent": 1.20512,
+      "relative_strength_percent": 0.707601,
+      "sector": "Utilities",
+      "sector_etf": "XLU",
+      "ticker": "ETR"
+    },
+    "FDX": {
+      "adx": 20.382654,
+      "atr_percent": 2.064195,
+      "avg_dollar_volume_20d": 389035287.0,
+      "avg_volume_20d": 1274528.0,
+      "checks": {
+        "above_daily_ema_20": true,
+        "above_daily_ema_50": true,
+        "atr_percent": true,
+        "average_dollar_volume": true,
+        "average_volume": true,
+        "daily_adx": true,
+        "minimum_price": true,
+        "positive_relative_strength": true
+      },
+      "close": 315.934998,
+      "ema_fast": 307.936039,
+      "ema_slow": 308.520401,
+      "relative_20d_percent": -1.401903,
+      "relative_5d_percent": 2.754635,
+      "relative_strength_percent": 1.831333,
+      "sector": "Industrials",
+      "sector_etf": "XLI",
+      "ticker": "FDX"
+    },
+    "FFIV": {
+      "adx": 43.508543,
+      "atr_percent": 4.051233,
+      "avg_dollar_volume_20d": 562418691.0,
+      "avg_volume_20d": 1356446.0,
+      "checks": {
+        "above_daily_ema_20": true,
+        "above_daily_ema_50": true,
+        "atr_percent": true,
+        "average_dollar_volume": true,
+        "average_volume": true,
+        "daily_adx": true,
+        "minimum_price": true,
+        "positive_relative_strength": true
+      },
+      "close": 458.725006,
+      "ema_fast": 418.125296,
+      "ema_slow": 397.396783,
+      "relative_20d_percent": 36.836457,
+      "relative_5d_percent": 2.504518,
+      "relative_strength_percent": 10.787938,
       "sector": "Information Technology",
       "sector_etf": "XLK",
       "ticker": "FFIV"
     },
-    "FTNT": {
-      "adx": 38.506092,
-      "atr_percent": 4.371686,
-      "avg_dollar_volume_20d": 1139363814.0,
-      "avg_volume_20d": 6503361.0,
+    "FOX": {
+      "adx": 25.167935,
+      "atr_percent": 2.393902,
+      "avg_dollar_volume_20d": 73919696.0,
+      "avg_volume_20d": 1182297.0,
       "checks": {
         "above_daily_ema_20": true,
         "above_daily_ema_50": true,
@@ -290,21 +340,71 @@
         "minimum_price": true,
         "positive_relative_strength": true
       },
-      "close": 202.139999,
-      "ema_fast": 175.956197,
-      "ema_slow": 164.269204,
-      "relative_20d_percent": 42.222659,
-      "relative_5d_percent": 11.368414,
-      "relative_strength_percent": 12.720502,
+      "close": 65.970001,
+      "ema_fast": 63.130042,
+      "ema_slow": 61.032559,
+      "relative_20d_percent": 4.556305,
+      "relative_5d_percent": 2.200952,
+      "relative_strength_percent": 0.248155,
+      "sector": "Communication Services",
+      "sector_etf": "XLC",
+      "ticker": "FOX"
+    },
+    "FOXA": {
+      "adx": 25.969671,
+      "atr_percent": 2.479934,
+      "avg_dollar_volume_20d": 353404180.0,
+      "avg_volume_20d": 5048570.0,
+      "checks": {
+        "above_daily_ema_20": true,
+        "above_daily_ema_50": true,
+        "atr_percent": true,
+        "average_dollar_volume": true,
+        "average_volume": true,
+        "daily_adx": true,
+        "minimum_price": true,
+        "positive_relative_strength": true
+      },
+      "close": 73.959999,
+      "ema_fast": 70.643682,
+      "ema_slow": 68.289592,
+      "relative_20d_percent": 4.500087,
+      "relative_5d_percent": 2.397545,
+      "relative_strength_percent": 0.704888,
+      "sector": "Communication Services",
+      "sector_etf": "XLC",
+      "ticker": "FOXA"
+    },
+    "FTNT": {
+      "adx": 41.108248,
+      "atr_percent": 4.04665,
+      "avg_dollar_volume_20d": 1134952648.0,
+      "avg_volume_20d": 6353123.0,
+      "checks": {
+        "above_daily_ema_20": true,
+        "above_daily_ema_50": true,
+        "atr_percent": true,
+        "average_dollar_volume": true,
+        "average_volume": true,
+        "daily_adx": true,
+        "minimum_price": true,
+        "positive_relative_strength": true
+      },
+      "close": 207.429993,
+      "ema_fast": 181.265911,
+      "ema_slow": 167.413132,
+      "relative_20d_percent": 40.883323,
+      "relative_5d_percent": 7.664773,
+      "relative_strength_percent": 17.624153,
       "sector": "Information Technology",
       "sector_etf": "XLK",
       "ticker": "FTNT"
     },
-    "IRM": {
-      "adx": 23.454951,
-      "atr_percent": 2.782424,
-      "avg_dollar_volume_20d": 197427946.0,
-      "avg_volume_20d": 1831023.0,
+    "GEN": {
+      "adx": 25.705025,
+      "atr_percent": 2.84991,
+      "avg_dollar_volume_20d": 218770273.0,
+      "avg_volume_20d": 6904639.0,
       "checks": {
         "above_daily_ema_20": true,
         "above_daily_ema_50": true,
@@ -315,21 +415,96 @@
         "minimum_price": true,
         "positive_relative_strength": true
       },
-      "close": 115.559998,
-      "ema_fast": 109.620865,
-      "ema_slow": 110.306804,
-      "relative_20d_percent": 8.064546,
-      "relative_5d_percent": 1.646713,
-      "relative_strength_percent": 7.895638,
+      "close": 33.235001,
+      "ema_fast": 31.692912,
+      "ema_slow": 30.178561,
+      "relative_20d_percent": 8.03697,
+      "relative_5d_percent": 4.383616,
+      "relative_strength_percent": 1.634926,
+      "sector": "Information Technology",
+      "sector_etf": "XLK",
+      "ticker": "GEN"
+    },
+    "GM": {
+      "adx": 22.222948,
+      "atr_percent": 3.006441,
+      "avg_dollar_volume_20d": 909591189.0,
+      "avg_volume_20d": 10664743.0,
+      "checks": {
+        "above_daily_ema_20": true,
+        "above_daily_ema_50": true,
+        "atr_percent": true,
+        "average_dollar_volume": true,
+        "average_volume": true,
+        "daily_adx": true,
+        "minimum_price": true,
+        "positive_relative_strength": true
+      },
+      "close": 90.580002,
+      "ema_fast": 86.735782,
+      "ema_slow": 85.096736,
+      "relative_20d_percent": 8.838721,
+      "relative_5d_percent": -1.67835,
+      "relative_strength_percent": 3.295445,
+      "sector": "Consumer Discretionary",
+      "sector_etf": "XLY",
+      "ticker": "GM"
+    },
+    "HPQ": {
+      "adx": 20.173098,
+      "atr_percent": 3.835858,
+      "avg_dollar_volume_20d": 368896758.0,
+      "avg_volume_20d": 12118868.0,
+      "checks": {
+        "above_daily_ema_20": true,
+        "above_daily_ema_50": true,
+        "atr_percent": true,
+        "average_dollar_volume": true,
+        "average_volume": true,
+        "daily_adx": true,
+        "minimum_price": true,
+        "positive_relative_strength": true
+      },
+      "close": 32.845001,
+      "ema_fast": 30.797568,
+      "ema_slow": 30.394869,
+      "relative_20d_percent": 4.380189,
+      "relative_5d_percent": 7.006195,
+      "relative_strength_percent": 13.774813,
+      "sector": "Information Technology",
+      "sector_etf": "XLK",
+      "ticker": "HPQ"
+    },
+    "IRM": {
+      "adx": 24.326394,
+      "atr_percent": 2.664536,
+      "avg_dollar_volume_20d": 184765878.0,
+      "avg_volume_20d": 1702450.0,
+      "checks": {
+        "above_daily_ema_20": true,
+        "above_daily_ema_50": true,
+        "atr_percent": true,
+        "average_dollar_volume": true,
+        "average_volume": true,
+        "daily_adx": true,
+        "minimum_price": true,
+        "positive_relative_strength": true
+      },
+      "close": 114.495003,
+      "ema_fast": 110.623543,
+      "ema_slow": 110.680683,
+      "relative_20d_percent": 6.207176,
+      "relative_5d_percent": -0.043772,
+      "relative_strength_percent": 6.774376,
       "sector": "Real Estate",
       "sector_etf": "XLRE",
       "ticker": "IRM"
     },
     "JBL": {
-      "adx": 28.151968,
-      "atr_percent": 4.509864,
-      "avg_dollar_volume_20d": 425181664.0,
-      "avg_volume_20d": 1569771.0,
+      "adx": 26.890221,
+      "atr_percent": 4.162562,
+      "avg_dollar_volume_20d": 407861217.0,
+      "avg_volume_20d": 1488236.0,
       "checks": {
         "above_daily_ema_20": true,
         "above_daily_ema_50": true,
@@ -340,21 +515,21 @@
         "minimum_price": true,
         "positive_relative_strength": true
       },
-      "close": 300.940002,
-      "ema_fast": 273.238087,
-      "ema_slow": 270.236611,
-      "relative_20d_percent": 24.355187,
-      "relative_5d_percent": -3.549158,
-      "relative_strength_percent": 25.022194,
+      "close": 297.220001,
+      "ema_fast": 277.647141,
+      "ema_slow": 272.337031,
+      "relative_20d_percent": 18.104248,
+      "relative_5d_percent": -3.210723,
+      "relative_strength_percent": 21.730681,
       "sector": "Information Technology",
       "sector_etf": "XLK",
       "ticker": "JBL"
     },
     "MCHP": {
-      "adx": 20.061888,
-      "atr_percent": 4.812741,
-      "avg_dollar_volume_20d": 1001560279.0,
-      "avg_volume_20d": 16056117.0,
+      "adx": 20.744355,
+      "atr_percent": 4.466138,
+      "avg_dollar_volume_20d": 961147891.0,
+      "avg_volume_20d": 15333525.0,
       "checks": {
         "above_daily_ema_20": true,
         "above_daily_ema_50": true,
@@ -365,21 +540,21 @@
         "minimum_price": true,
         "positive_relative_strength": true
       },
-      "close": 67.300003,
-      "ema_fast": 62.930738,
-      "ema_slow": 65.342434,
-      "relative_20d_percent": 9.163656,
-      "relative_5d_percent": 4.560667,
-      "relative_strength_percent": 12.436312,
+      "close": 67.269997,
+      "ema_fast": 63.784255,
+      "ema_slow": 65.519651,
+      "relative_20d_percent": 5.858734,
+      "relative_5d_percent": 4.965165,
+      "relative_strength_percent": 13.150973,
       "sector": "Information Technology",
       "sector_etf": "XLK",
       "ticker": "MCHP"
     },
     "META": {
-      "adx": 24.508402,
-      "atr_percent": 3.150589,
-      "avg_dollar_volume_20d": 9444028858.0,
-      "avg_volume_20d": 14090250.0,
+      "adx": 25.884375,
+      "atr_percent": 2.990903,
+      "avg_dollar_volume_20d": 8941855900.0,
+      "avg_volume_20d": 13199671.0,
       "checks": {
         "above_daily_ema_20": true,
         "above_daily_ema_50": true,
@@ -390,21 +565,21 @@
         "minimum_price": true,
         "positive_relative_strength": true
       },
-      "close": 736.890015,
-      "ema_fast": 681.917498,
-      "ema_slow": 661.879167,
-      "relative_20d_percent": 8.81925,
-      "relative_5d_percent": -1.516875,
-      "relative_strength_percent": 8.261884,
+      "close": 722.359985,
+      "ema_fast": 689.835637,
+      "ema_slow": 666.783882,
+      "relative_20d_percent": 7.863468,
+      "relative_5d_percent": -0.68622,
+      "relative_strength_percent": 4.016527,
       "sector": "Communication Services",
       "sector_etf": "XLC",
       "ticker": "META"
     },
-    "NFLX": {
-      "adx": 22.132772,
-      "atr_percent": 2.835401,
-      "avg_dollar_volume_20d": 2451116456.0,
-      "avg_volume_20d": 40284079.0,
+    "MRNA": {
+      "adx": 24.183756,
+      "atr_percent": 7.445661,
+      "avg_dollar_volume_20d": 2264473294.0,
+      "avg_volume_20d": 9327129.0,
       "checks": {
         "above_daily_ema_20": true,
         "above_daily_ema_50": true,
@@ -415,21 +590,21 @@
         "minimum_price": true,
         "positive_relative_strength": true
       },
-      "close": 65.589996,
-      "ema_fast": 61.663008,
-      "ema_slow": 63.240989,
-      "relative_20d_percent": -1.601894,
-      "relative_5d_percent": 2.23057,
-      "relative_strength_percent": 4.113845,
-      "sector": "Communication Services",
-      "sector_etf": "XLC",
-      "ticker": "NFLX"
+      "close": 252.145004,
+      "ema_fast": 240.423571,
+      "ema_slow": 226.346048,
+      "relative_20d_percent": 4.249402,
+      "relative_5d_percent": 0.547833,
+      "relative_strength_percent": 5.416773,
+      "sector": "Health Care",
+      "sector_etf": "XLV",
+      "ticker": "MRNA"
     },
     "NTAP": {
-      "adx": 23.165653,
-      "atr_percent": 4.229734,
-      "avg_dollar_volume_20d": 383684125.0,
-      "avg_volume_20d": 2134832.0,
+      "adx": 24.244428,
+      "atr_percent": 4.059563,
+      "avg_dollar_volume_20d": 359463447.0,
+      "avg_volume_20d": 1977792.0,
       "checks": {
         "above_daily_ema_20": true,
         "above_daily_ema_50": true,
@@ -440,21 +615,21 @@
         "minimum_price": true,
         "positive_relative_strength": true
       },
-      "close": 206.179993,
-      "ema_fast": 185.827194,
-      "ema_slow": 186.109587,
-      "relative_20d_percent": 17.402526,
-      "relative_5d_percent": 6.837831,
-      "relative_strength_percent": 14.130625,
+      "close": 201.690002,
+      "ema_fast": 188.62208,
+      "ema_slow": 187.271402,
+      "relative_20d_percent": 16.455766,
+      "relative_5d_percent": 3.01956,
+      "relative_strength_percent": 16.728319,
       "sector": "Information Technology",
       "sector_etf": "XLK",
       "ticker": "NTAP"
     },
-    "PANW": {
-      "adx": 30.345533,
-      "atr_percent": 4.452142,
-      "avg_dollar_volume_20d": 3714556413.0,
-      "avg_volume_20d": 8219223.0,
+    "P": {
+      "adx": 20.440233,
+      "atr_percent": 5.198079,
+      "avg_dollar_volume_20d": 303258548.0,
+      "avg_volume_20d": 2514088.0,
       "checks": {
         "above_daily_ema_20": true,
         "above_daily_ema_50": true,
@@ -465,46 +640,46 @@
         "minimum_price": true,
         "positive_relative_strength": true
       },
-      "close": 500.950012,
-      "ema_fast": 450.535812,
-      "ema_slow": 410.918133,
-      "relative_20d_percent": 33.105929,
-      "relative_5d_percent": 6.245361,
-      "relative_strength_percent": 8.859403,
+      "close": 136.320007,
+      "ema_fast": 124.559233,
+      "ema_slow": 118.162581,
+      "relative_20d_percent": 25.675684,
+      "relative_5d_percent": 0.741627,
+      "relative_strength_percent": 21.56571,
+      "sector": "Information Technology",
+      "sector_etf": "XLK",
+      "ticker": "P"
+    },
+    "PANW": {
+      "adx": 32.033055,
+      "atr_percent": 4.131696,
+      "avg_dollar_volume_20d": 3561984812.0,
+      "avg_volume_20d": 7721736.0,
+      "checks": {
+        "above_daily_ema_20": true,
+        "above_daily_ema_50": true,
+        "atr_percent": true,
+        "average_dollar_volume": true,
+        "average_volume": true,
+        "daily_adx": true,
+        "minimum_price": true,
+        "positive_relative_strength": true
+      },
+      "close": 508.079987,
+      "ema_fast": 460.287907,
+      "ema_slow": 418.088889,
+      "relative_20d_percent": 23.028463,
+      "relative_5d_percent": 4.365786,
+      "relative_strength_percent": 12.54767,
       "sector": "Information Technology",
       "sector_etf": "XLK",
       "ticker": "PANW"
     },
-    "PCG": {
-      "adx": 27.116856,
-      "atr_percent": 2.311931,
-      "avg_dollar_volume_20d": 411380893.0,
-      "avg_volume_20d": 28378561.0,
-      "checks": {
-        "above_daily_ema_20": true,
-        "above_daily_ema_50": true,
-        "atr_percent": true,
-        "average_dollar_volume": true,
-        "average_volume": true,
-        "daily_adx": true,
-        "minimum_price": true,
-        "positive_relative_strength": true
-      },
-      "close": 15.01,
-      "ema_fast": 14.45045,
-      "ema_slow": 14.1407,
-      "relative_20d_percent": 5.076027,
-      "relative_5d_percent": -0.43884,
-      "relative_strength_percent": 1.993252,
-      "sector": "Utilities",
-      "sector_etf": "XLU",
-      "ticker": "PCG"
-    },
     "PLTR": {
-      "adx": 21.987903,
-      "atr_percent": 3.814001,
-      "avg_dollar_volume_20d": 3574353926.0,
-      "avg_volume_20d": 19060057.0,
+      "adx": 23.216576,
+      "atr_percent": 3.560278,
+      "avg_dollar_volume_20d": 3416723056.0,
+      "avg_volume_20d": 17890139.0,
       "checks": {
         "above_daily_ema_20": true,
         "above_daily_ema_50": true,
@@ -515,46 +690,21 @@
         "minimum_price": true,
         "positive_relative_strength": true
       },
-      "close": 208.160004,
-      "ema_fast": 189.61003,
-      "ema_slow": 182.354636,
-      "relative_20d_percent": 19.689902,
-      "relative_5d_percent": 5.601366,
-      "relative_strength_percent": 9.867155,
+      "close": 208.020004,
+      "ema_fast": 192.846307,
+      "ema_slow": 184.282734,
+      "relative_20d_percent": 20.78829,
+      "relative_5d_percent": 1.834633,
+      "relative_strength_percent": 12.692348,
       "sector": "Information Technology",
       "sector_etf": "XLK",
       "ticker": "PLTR"
     },
-    "RDDT": {
-      "adx": 25.435998,
-      "atr_percent": 4.616131,
-      "avg_dollar_volume_20d": 421752519.0,
-      "avg_volume_20d": 4158946.0,
-      "checks": {
-        "above_daily_ema_20": true,
-        "above_daily_ema_50": true,
-        "atr_percent": true,
-        "average_dollar_volume": true,
-        "average_volume": true,
-        "daily_adx": true,
-        "minimum_price": true,
-        "positive_relative_strength": true
-      },
-      "close": 115.269997,
-      "ema_fast": 103.926552,
-      "ema_slow": 110.727574,
-      "relative_20d_percent": 13.960192,
-      "relative_5d_percent": 8.443789,
-      "relative_strength_percent": 18.036023,
-      "sector": "Communication Services",
-      "sector_etf": "XLC",
-      "ticker": "RDDT"
-    },
     "SKYD": {
-      "adx": 31.702612,
-      "atr_percent": 4.824737,
-      "avg_dollar_volume_20d": 170672177.0,
-      "avg_volume_20d": 22360585.0,
+      "adx": 34.062303,
+      "atr_percent": 4.740029,
+      "avg_dollar_volume_20d": 175717946.0,
+      "avg_volume_20d": 22661614.0,
       "checks": {
         "above_daily_ema_20": true,
         "above_daily_ema_50": true,
@@ -565,21 +715,21 @@
         "minimum_price": true,
         "positive_relative_strength": true
       },
-      "close": 8.77,
-      "ema_fast": 7.721238,
-      "ema_slow": 7.766711,
-      "relative_20d_percent": 22.299041,
-      "relative_5d_percent": -2.431509,
-      "relative_strength_percent": 21.330201,
+      "close": 8.655,
+      "ema_fast": 7.913463,
+      "ema_slow": 7.844996,
+      "relative_20d_percent": 26.170677,
+      "relative_5d_percent": 1.879169,
+      "relative_strength_percent": 6.246952,
       "sector": "Communication Services",
       "sector_etf": "XLC",
       "ticker": "SKYD"
     },
-    "SMCI": {
-      "adx": 20.302426,
-      "atr_percent": 6.305207,
-      "avg_dollar_volume_20d": 735530539.0,
-      "avg_volume_20d": 30399959.0,
+    "STLD": {
+      "adx": 22.657628,
+      "atr_percent": 3.206019,
+      "avg_dollar_volume_20d": 222434059.0,
+      "avg_volume_20d": 1028675.0,
       "checks": {
         "above_daily_ema_20": true,
         "above_daily_ema_50": true,
@@ -590,71 +740,21 @@
         "minimum_price": true,
         "positive_relative_strength": true
       },
-      "close": 27.68,
-      "ema_fast": 25.162061,
-      "ema_slow": 27.5146,
-      "relative_20d_percent": 11.192278,
-      "relative_5d_percent": 7.54808,
-      "relative_strength_percent": 18.51611,
-      "sector": "Information Technology",
-      "sector_etf": "XLK",
-      "ticker": "SMCI"
-    },
-    "TKO": {
-      "adx": 24.428894,
-      "atr_percent": 2.771086,
-      "avg_dollar_volume_20d": 256229889.0,
-      "avg_volume_20d": 1206364.0,
-      "checks": {
-        "above_daily_ema_20": true,
-        "above_daily_ema_50": true,
-        "atr_percent": true,
-        "average_dollar_volume": true,
-        "average_volume": true,
-        "daily_adx": true,
-        "minimum_price": true,
-        "positive_relative_strength": true
-      },
-      "close": 227.050003,
-      "ema_fast": 212.71975,
-      "ema_slow": 201.452663,
-      "relative_20d_percent": 6.596951,
-      "relative_5d_percent": 1.623246,
-      "relative_strength_percent": 3.749018,
-      "sector": "Communication Services",
-      "sector_etf": "XLC",
-      "ticker": "TKO"
-    },
-    "UDR": {
-      "adx": 22.845469,
-      "atr_percent": 1.596211,
-      "avg_dollar_volume_20d": 142825544.0,
-      "avg_volume_20d": 3866572.0,
-      "checks": {
-        "above_daily_ema_20": true,
-        "above_daily_ema_50": true,
-        "atr_percent": true,
-        "average_dollar_volume": true,
-        "average_volume": true,
-        "daily_adx": true,
-        "minimum_price": true,
-        "positive_relative_strength": true
-      },
-      "close": 38.709999,
-      "ema_fast": 37.088123,
-      "ema_slow": 36.507154,
-      "relative_20d_percent": 2.576363,
-      "relative_5d_percent": 1.887683,
-      "relative_strength_percent": 1.242107,
-      "sector": "Real Estate",
-      "sector_etf": "XLRE",
-      "ticker": "UDR"
+      "close": 229.580002,
+      "ema_fast": 219.826383,
+      "ema_slow": 224.6921,
+      "relative_20d_percent": 8.237862,
+      "relative_5d_percent": 4.26138,
+      "relative_strength_percent": 5.618156,
+      "sector": "Materials",
+      "sector_etf": "XLB",
+      "ticker": "STLD"
     },
     "UPS": {
-      "adx": 21.555751,
-      "atr_percent": 2.099918,
-      "avg_dollar_volume_20d": 543116324.0,
-      "avg_volume_20d": 4818474.0,
+      "adx": 21.530899,
+      "atr_percent": 1.903891,
+      "avg_dollar_volume_20d": 512344314.0,
+      "avg_volume_20d": 4542546.0,
       "checks": {
         "above_daily_ema_20": true,
         "above_daily_ema_50": true,
@@ -665,21 +765,21 @@
         "minimum_price": true,
         "positive_relative_strength": true
       },
-      "close": 115.129997,
-      "ema_fast": 111.811622,
-      "ema_slow": 109.385928,
-      "relative_20d_percent": -0.834441,
-      "relative_5d_percent": 1.79022,
-      "relative_strength_percent": 0.180406,
+      "close": 116.029999,
+      "ema_fast": 112.521713,
+      "ema_slow": 109.872664,
+      "relative_20d_percent": 0.797389,
+      "relative_5d_percent": 1.794419,
+      "relative_strength_percent": 1.276708,
       "sector": "Industrials",
       "sector_etf": "XLI",
       "ticker": "UPS"
     },
     "VZ": {
-      "adx": 21.698492,
-      "atr_percent": 1.859527,
-      "avg_dollar_volume_20d": 1067620862.0,
-      "avg_volume_20d": 21916490.0,
+      "adx": 25.156297,
+      "atr_percent": 1.702207,
+      "avg_dollar_volume_20d": 1015580549.0,
+      "avg_volume_20d": 20732000.0,
       "checks": {
         "above_daily_ema_20": true,
         "above_daily_ema_50": true,
@@ -690,60 +790,35 @@
         "minimum_price": true,
         "positive_relative_strength": true
       },
-      "close": 51.290001,
-      "ema_fast": 48.825534,
-      "ema_slow": 47.614096,
-      "relative_20d_percent": -3.522785,
-      "relative_5d_percent": -0.400468,
-      "relative_strength_percent": 1.610881,
+      "close": 51.465,
+      "ema_fast": 49.292716,
+      "ema_slow": 47.905119,
+      "relative_20d_percent": 2.751866,
+      "relative_5d_percent": 1.892555,
+      "relative_strength_percent": 0.451203,
       "sector": "Communication Services",
       "sector_etf": "XLC",
       "ticker": "VZ"
-    },
-    "WELL": {
-      "adx": 20.465431,
-      "atr_percent": 1.875074,
-      "avg_dollar_volume_20d": 793245243.0,
-      "avg_volume_20d": 3144845.0,
-      "checks": {
-        "above_daily_ema_20": true,
-        "above_daily_ema_50": true,
-        "atr_percent": true,
-        "average_dollar_volume": true,
-        "average_volume": true,
-        "daily_adx": true,
-        "minimum_price": true,
-        "positive_relative_strength": true
-      },
-      "close": 266.809998,
-      "ema_fast": 253.840729,
-      "ema_slow": 247.139901,
-      "relative_20d_percent": 5.393279,
-      "relative_5d_percent": 2.686084,
-      "relative_strength_percent": 1.179509,
-      "sector": "Real Estate",
-      "sector_etf": "XLRE",
-      "ticker": "WELL"
     }
   },
-  "last_daily_refresh": "2026-12-24",
-  "last_paper_monitor_at": "2026-12-23T14:25:30.426473-05:00",
-  "last_scan_bar": "2026-12-23T14:00:00-05:00",
+  "last_daily_refresh": "2026-12-29",
+  "last_paper_monitor_at": "2026-12-29T15:34:48.833297-05:00",
+  "last_scan_bar": "2026-12-29T15:15:00-05:00",
   "last_summary_date": "2026-12-24",
   "market_regime": {
     "allow_new_longs": true,
-    "checked_at": "2026-12-23T14:25:30.426473-05:00",
+    "checked_at": "2026-12-29T15:34:48.833297-05:00",
     "metrics": {
-      "qqq_close": 674.48,
-      "qqq_ema20": 658.126586,
-      "qqq_ema20_slope_percent": 1.073938,
-      "spy_atr_expansion_ratio": 0.922147,
-      "spy_close": 732.4499,
-      "spy_downside_return_percent": 1.8508,
-      "spy_ema20": 721.841316,
-      "spy_ema20_slope_percent": 0.101407,
-      "vix_close": 15.81,
-      "vix_expansion_ratio": 0.704483,
+      "qqq_close": 674.99,
+      "qqq_ema20": 664.285609,
+      "qqq_ema20_slope_percent": 1.200536,
+      "spy_atr_expansion_ratio": 0.836324,
+      "spy_close": 736.455,
+      "spy_downside_return_percent": 0.2744,
+      "spy_ema20": 726.758415,
+      "spy_ema20_slope_percent": 0.837179,
+      "vix_close": 15.53,
+      "vix_expansion_ratio": 0.763408,
       "volatility_expanding_down": false
     },
     "reasons": []
@@ -1243,8 +1318,8 @@
       "updated_at": "2026-09-04T12:15:00-04:00"
     },
     "AKAM": {
-      "alpha_score": 34.189,
-      "composite_z": -0.4073,
+      "alpha_score": 94.145,
+      "composite_z": 1.567,
       "factor_breakdown": {
         "gamma": {
           "raw": null,
@@ -1253,22 +1328,22 @@
           "z": null
         },
         "relative_strength": {
-          "raw": 13.410137,
+          "raw": 15.493668,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": 0.3438
+          "z": 1.2741
         },
         "volatility": {
-          "raw": 0.0,
+          "raw": 2.435957,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": -0.8264
+          "z": 2.0644
         },
         "volume": {
-          "raw": -0.504853,
+          "raw": 1.26947,
           "status": "CONFIRMED",
           "weight": 0.2,
-          "z": -0.9054
+          "z": 1.2604
         }
       },
       "gates": {
@@ -1277,9 +1352,9 @@
         "volatility_transition": false,
         "volume_absorption": false
       },
-      "score": 34,
-      "tier": null,
-      "updated_at": "2026-12-23T14:00:00-05:00"
+      "score": 94,
+      "tier": "B",
+      "updated_at": "2026-12-29T15:15:00-05:00"
     },
     "ALB": {
       "alpha_score": 80.834,
@@ -1567,8 +1642,8 @@
       "updated_at": "2026-09-30T13:45:00-04:00"
     },
     "AMT": {
-      "alpha_score": 31.853,
-      "composite_z": -0.4718,
+      "alpha_score": 15.956,
+      "composite_z": -0.9962,
       "factor_breakdown": {
         "gamma": {
           "raw": null,
@@ -1577,22 +1652,22 @@
           "z": null
         },
         "relative_strength": {
-          "raw": 7.698208,
+          "raw": 2.738387,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": 0.0974
+          "z": -0.7994
         },
         "volatility": {
           "raw": 0.0,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": -1.1305
+          "z": -0.8417
         },
         "volume": {
-          "raw": -0.173252,
+          "raw": -0.822026,
           "status": "CONFIRMED",
           "weight": 0.2,
-          "z": -0.3376
+          "z": -1.5233
         }
       },
       "gates": {
@@ -1601,9 +1676,9 @@
         "volatility_transition": false,
         "volume_absorption": false
       },
-      "score": 32,
+      "score": 16,
       "tier": null,
-      "updated_at": "2026-10-13T15:15:00-04:00"
+      "updated_at": "2026-12-29T15:15:00-05:00"
     },
     "AMZN": {
       "alpha_score": 28.625,
@@ -1645,8 +1720,8 @@
       "updated_at": "2026-08-14T15:15:00-04:00"
     },
     "ANET": {
-      "alpha_score": 60.98,
-      "composite_z": 0.2788,
+      "alpha_score": 41.313,
+      "composite_z": -0.2195,
       "factor_breakdown": {
         "gamma": {
           "raw": null,
@@ -1655,22 +1730,22 @@
           "z": null
         },
         "relative_strength": {
-          "raw": 18.173828,
+          "raw": 14.298576,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": 0.8493
+          "z": 1.0798
         },
         "volatility": {
-          "raw": 0.755854,
+          "raw": 0.0,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": 0.119
+          "z": -0.8417
         },
         "volume": {
-          "raw": -0.182715,
+          "raw": -0.605503,
           "status": "CONFIRMED",
           "weight": 0.2,
-          "z": -0.3374
+          "z": -1.2351
         }
       },
       "gates": {
@@ -1679,9 +1754,9 @@
         "volatility_transition": false,
         "volume_absorption": false
       },
-      "score": 61,
-      "tier": "B",
-      "updated_at": "2026-12-23T14:00:00-05:00"
+      "score": 41,
+      "tier": null,
+      "updated_at": "2026-12-29T15:15:00-05:00"
     },
     "APA": {
       "alpha_score": 67.412,
@@ -1762,8 +1837,8 @@
       "updated_at": "2026-08-20T13:30:00-04:00"
     },
     "APP": {
-      "alpha_score": 38.596,
-      "composite_z": -0.2899,
+      "alpha_score": 30.9,
+      "composite_z": -0.4987,
       "factor_breakdown": {
         "gamma": {
           "raw": null,
@@ -1772,22 +1847,22 @@
           "z": null
         },
         "relative_strength": {
-          "raw": 18.134868,
+          "raw": 6.819987,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": 0.8452
+          "z": -0.1359
         },
         "volatility": {
-          "raw": 0.012708,
+          "raw": 0.6,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": -0.8105
+          "z": -0.1259
         },
         "volume": {
-          "raw": -0.678457,
+          "raw": -0.881145,
           "status": "CONFIRMED",
           "weight": 0.2,
-          "z": -1.2116
+          "z": -1.602
         }
       },
       "gates": {
@@ -1796,9 +1871,9 @@
         "volatility_transition": false,
         "volume_absorption": false
       },
-      "score": 39,
+      "score": 31,
       "tier": null,
-      "updated_at": "2026-12-23T14:00:00-05:00"
+      "updated_at": "2026-12-29T15:15:00-05:00"
     },
     "ARE": {
       "alpha_score": 30.636,
@@ -1878,9 +1953,9 @@
       "tier": null,
       "updated_at": "2026-08-21T15:30:00-04:00"
     },
-    "AXON": {
-      "alpha_score": 58.225,
-      "composite_z": 0.2077,
+    "AVGO": {
+      "alpha_score": 40.184,
+      "composite_z": -0.2486,
       "factor_breakdown": {
         "gamma": {
           "raw": null,
@@ -1889,33 +1964,72 @@
           "z": null
         },
         "relative_strength": {
-          "raw": 28.660832,
+          "raw": 10.771854,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": 1.9622
+          "z": 0.5065
         },
         "volatility": {
           "raw": 0.0,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": -0.8264
+          "z": -0.8417
         },
         "volume": {
-          "raw": -0.486502,
+          "raw": -0.046795,
           "status": "CONFIRMED",
           "weight": 0.2,
-          "z": -0.8731
+          "z": -0.4915
         }
       },
       "gates": {
         "gamma_positive_when_available": true,
-        "relative_strength": true,
+        "relative_strength": false,
         "volatility_transition": false,
         "volume_absorption": false
       },
-      "score": 58,
+      "score": 40,
       "tier": null,
-      "updated_at": "2026-12-23T14:00:00-05:00"
+      "updated_at": "2026-12-29T15:15:00-05:00"
+    },
+    "AXON": {
+      "alpha_score": 20.853,
+      "composite_z": -0.8115,
+      "factor_breakdown": {
+        "gamma": {
+          "raw": null,
+          "status": "UNAVAILABLE",
+          "weight": 0.2,
+          "z": null
+        },
+        "relative_strength": {
+          "raw": 4.630657,
+          "status": "CONFIRMED",
+          "weight": 0.3,
+          "z": -0.4918
+        },
+        "volatility": {
+          "raw": 0.0,
+          "status": "CONFIRMED",
+          "weight": 0.3,
+          "z": -0.8417
+        },
+        "volume": {
+          "raw": -0.613509,
+          "status": "CONFIRMED",
+          "weight": 0.2,
+          "z": -1.2458
+        }
+      },
+      "gates": {
+        "gamma_positive_when_available": true,
+        "relative_strength": false,
+        "volatility_transition": false,
+        "volume_absorption": false
+      },
+      "score": 21,
+      "tier": null,
+      "updated_at": "2026-12-29T15:15:00-05:00"
     },
     "BA": {
       "alpha_score": 32.644,
@@ -2681,8 +2795,8 @@
       "updated_at": "2026-10-13T15:15:00-04:00"
     },
     "CDW": {
-      "alpha_score": 54.084,
-      "composite_z": 0.1026,
+      "alpha_score": 56.157,
+      "composite_z": 0.155,
       "factor_breakdown": {
         "gamma": {
           "raw": null,
@@ -2691,22 +2805,22 @@
           "z": null
         },
         "relative_strength": {
-          "raw": 6.397234,
+          "raw": 5.92004,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": 0.159
+          "z": -0.2822
         },
         "volatility": {
-          "raw": 0.076378,
+          "raw": 0.906981,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": -0.352
+          "z": 0.2403
         },
         "volume": {
-          "raw": 0.615381,
+          "raw": 0.835403,
           "status": "CONFIRMED",
           "weight": 0.2,
-          "z": 0.6998
+          "z": 0.6826
         }
       },
       "gates": {
@@ -2715,9 +2829,9 @@
         "volatility_transition": false,
         "volume_absorption": false
       },
-      "score": 54,
+      "score": 56,
       "tier": null,
-      "updated_at": "2026-09-04T12:15:00-04:00"
+      "updated_at": "2026-12-29T15:15:00-05:00"
     },
     "CEG": {
       "alpha_score": 43.075,
@@ -3383,8 +3497,8 @@
       "updated_at": "2026-10-09T14:15:00-04:00"
     },
     "CSCO": {
-      "alpha_score": 40.512,
-      "composite_z": -0.2401,
+      "alpha_score": 78.185,
+      "composite_z": 0.7785,
       "factor_breakdown": {
         "gamma": {
           "raw": null,
@@ -3393,33 +3507,33 @@
           "z": null
         },
         "relative_strength": {
-          "raw": 16.203941,
+          "raw": 19.577602,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": 0.6403
+          "z": 1.9379
         },
         "volatility": {
-          "raw": 0.056542,
+          "raw": 0.370167,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": -0.7556
+          "z": -0.4001
         },
         "volume": {
-          "raw": -0.437976,
+          "raw": 0.928935,
           "status": "CONFIRMED",
           "weight": 0.2,
-          "z": -0.7875
+          "z": 0.8071
         }
       },
       "gates": {
         "gamma_positive_when_available": true,
-        "relative_strength": false,
+        "relative_strength": true,
         "volatility_transition": false,
         "volume_absorption": false
       },
-      "score": 41,
-      "tier": null,
-      "updated_at": "2026-12-23T14:00:00-05:00"
+      "score": 78,
+      "tier": "B",
+      "updated_at": "2026-12-29T15:15:00-05:00"
     },
     "CSGP": {
       "alpha_score": 17.376,
@@ -4095,8 +4209,8 @@
       "updated_at": "2026-08-10T14:45:00-04:00"
     },
     "DRI": {
-      "alpha_score": 28.379,
-      "composite_z": -0.5716,
+      "alpha_score": 64.054,
+      "composite_z": 0.3599,
       "factor_breakdown": {
         "gamma": {
           "raw": null,
@@ -4105,33 +4219,33 @@
           "z": null
         },
         "relative_strength": {
-          "raw": 2.395313,
+          "raw": 2.030865,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": -0.825
+          "z": -0.9144
         },
         "volatility": {
-          "raw": 0.4,
+          "raw": 1.426339,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": -0.3261
+          "z": 0.8599
         },
         "volume": {
-          "raw": -0.308887,
+          "raw": 1.465519,
           "status": "CONFIRMED",
           "weight": 0.2,
-          "z": -0.5599
+          "z": 1.5213
         }
       },
       "gates": {
         "gamma_positive_when_available": true,
         "relative_strength": false,
         "volatility_transition": false,
-        "volume_absorption": false
+        "volume_absorption": true
       },
-      "score": 28,
-      "tier": null,
-      "updated_at": "2026-12-23T14:00:00-05:00"
+      "score": 64,
+      "tier": "B",
+      "updated_at": "2026-12-29T15:15:00-05:00"
     },
     "DXCM": {
       "alpha_score": 23.643,
@@ -4262,6 +4376,45 @@
       "tier": "B",
       "updated_at": "2026-09-04T12:15:00-04:00"
     },
+    "ELV": {
+      "alpha_score": 66.845,
+      "composite_z": 0.4356,
+      "factor_breakdown": {
+        "gamma": {
+          "raw": null,
+          "status": "UNAVAILABLE",
+          "weight": 0.2,
+          "z": null
+        },
+        "relative_strength": {
+          "raw": 1.984945,
+          "status": "CONFIRMED",
+          "weight": 0.3,
+          "z": -0.9219
+        },
+        "volatility": {
+          "raw": 2.050501,
+          "status": "CONFIRMED",
+          "weight": 0.3,
+          "z": 1.6046
+        },
+        "volume": {
+          "raw": 0.862302,
+          "status": "CONFIRMED",
+          "weight": 0.2,
+          "z": 0.7184
+        }
+      },
+      "gates": {
+        "gamma_positive_when_available": true,
+        "relative_strength": false,
+        "volatility_transition": false,
+        "volume_absorption": false
+      },
+      "score": 67,
+      "tier": "B",
+      "updated_at": "2026-12-29T15:15:00-05:00"
+    },
     "EMR": {
       "alpha_score": 45.706,
       "composite_z": -0.1079,
@@ -4339,6 +4492,45 @@
       "score": 48,
       "tier": null,
       "updated_at": "2026-09-08T15:15:00-04:00"
+    },
+    "ETR": {
+      "alpha_score": 62.373,
+      "composite_z": 0.3153,
+      "factor_breakdown": {
+        "gamma": {
+          "raw": null,
+          "status": "UNAVAILABLE",
+          "weight": 0.2,
+          "z": null
+        },
+        "relative_strength": {
+          "raw": 0.018007,
+          "status": "CONFIRMED",
+          "weight": 0.3,
+          "z": -1.2416
+        },
+        "volatility": {
+          "raw": 2.231526,
+          "status": "CONFIRMED",
+          "weight": 0.3,
+          "z": 1.8205
+        },
+        "volume": {
+          "raw": 0.617626,
+          "status": "CONFIRMED",
+          "weight": 0.2,
+          "z": 0.3928
+        }
+      },
+      "gates": {
+        "gamma_positive_when_available": true,
+        "relative_strength": false,
+        "volatility_transition": false,
+        "volume_absorption": false
+      },
+      "score": 62,
+      "tier": "B",
+      "updated_at": "2026-12-29T15:15:00-05:00"
     },
     "EVRG": {
       "alpha_score": 73.399,
@@ -4575,8 +4767,8 @@
       "updated_at": "2026-09-04T12:15:00-04:00"
     },
     "FDX": {
-      "alpha_score": 24.001,
-      "composite_z": -0.7063,
+      "alpha_score": 42.379,
+      "composite_z": -0.1922,
       "factor_breakdown": {
         "gamma": {
           "raw": null,
@@ -4585,22 +4777,22 @@
           "z": null
         },
         "relative_strength": {
-          "raw": 1.906076,
+          "raw": 0.676366,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": -0.7767
+          "z": -1.1346
         },
         "volatility": {
-          "raw": 0.210763,
+          "raw": 0.850095,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": -0.6174
+          "z": 0.1725
         },
         "volume": {
-          "raw": -0.295524,
+          "raw": 0.829163,
           "status": "CONFIRMED",
           "weight": 0.2,
-          "z": -0.7339
+          "z": 0.6743
         }
       },
       "gates": {
@@ -4609,9 +4801,9 @@
         "volatility_transition": false,
         "volume_absorption": false
       },
-      "score": 24,
+      "score": 42,
       "tier": null,
-      "updated_at": "2026-08-21T15:30:00-04:00"
+      "updated_at": "2026-12-29T15:15:00-05:00"
     },
     "FERG": {
       "alpha_score": 21.432,
@@ -4653,8 +4845,8 @@
       "updated_at": "2026-08-17T15:30:00-04:00"
     },
     "FFIV": {
-      "alpha_score": 67.508,
-      "composite_z": 0.454,
+      "alpha_score": 76.684,
+      "composite_z": 0.7285,
       "factor_breakdown": {
         "gamma": {
           "raw": null,
@@ -4663,37 +4855,37 @@
           "z": null
         },
         "relative_strength": {
-          "raw": 20.538337,
+          "raw": 19.670488,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": 1.1002
+          "z": 1.953
         },
         "volatility": {
-          "raw": 0.018123,
+          "raw": 0.439829,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": -0.8037
+          "z": -0.317
         },
         "volume": {
-          "raw": 0.786169,
+          "raw": 0.668068,
           "status": "CONFIRMED",
           "weight": 0.2,
-          "z": 1.3711
+          "z": 0.4599
         }
       },
       "gates": {
         "gamma_positive_when_available": true,
-        "relative_strength": false,
+        "relative_strength": true,
         "volatility_transition": false,
         "volume_absorption": false
       },
-      "score": 68,
+      "score": 77,
       "tier": "B",
-      "updated_at": "2026-12-23T14:00:00-05:00"
+      "updated_at": "2026-12-29T15:15:00-05:00"
     },
     "FOX": {
-      "alpha_score": 42.165,
-      "composite_z": -0.1977,
+      "alpha_score": 41.474,
+      "composite_z": -0.2154,
       "factor_breakdown": {
         "gamma": {
           "raw": null,
@@ -4702,22 +4894,22 @@
           "z": null
         },
         "relative_strength": {
-          "raw": 11.873271,
+          "raw": 3.378629,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": 0.8469
+          "z": -0.6953
         },
         "volatility": {
-          "raw": 0.178707,
+          "raw": 0.368034,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": -0.6695
+          "z": -0.4027
         },
         "volume": {
-          "raw": -0.625675,
+          "raw": 0.912669,
           "status": "CONFIRMED",
           "weight": 0.2,
-          "z": -1.0567
+          "z": 0.7855
         }
       },
       "gates": {
@@ -4726,13 +4918,13 @@
         "volatility_transition": false,
         "volume_absorption": false
       },
-      "score": 42,
+      "score": 41,
       "tier": null,
-      "updated_at": "2026-08-21T15:30:00-04:00"
+      "updated_at": "2026-12-29T15:15:00-05:00"
     },
     "FOXA": {
-      "alpha_score": 47.299,
-      "composite_z": -0.0678,
+      "alpha_score": 50.487,
+      "composite_z": 0.0122,
       "factor_breakdown": {
         "gamma": {
           "raw": null,
@@ -4741,22 +4933,22 @@
           "z": null
         },
         "relative_strength": {
-          "raw": 5.942996,
+          "raw": 3.448816,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": 0.0683
+          "z": -0.6839
         },
         "volatility": {
-          "raw": 1.329502,
+          "raw": 0.802379,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": 0.4795
+          "z": 0.1155
         },
         "volume": {
-          "raw": -0.787723,
+          "raw": 0.999752,
           "status": "CONFIRMED",
           "weight": 0.2,
-          "z": -1.0927
+          "z": 0.9014
         }
       },
       "gates": {
@@ -4765,9 +4957,9 @@
         "volatility_transition": false,
         "volume_absorption": false
       },
-      "score": 47,
+      "score": 50,
       "tier": null,
-      "updated_at": "2026-09-02T15:15:00-04:00"
+      "updated_at": "2026-12-29T15:15:00-05:00"
     },
     "FSLR": {
       "factors": {
@@ -4782,8 +4974,8 @@
       "updated_at": "2026-08-11T15:00:00-04:00"
     },
     "FTNT": {
-      "alpha_score": 58.297,
-      "composite_z": 0.2095,
+      "alpha_score": 66.805,
+      "composite_z": 0.4345,
       "factor_breakdown": {
         "gamma": {
           "raw": null,
@@ -4792,33 +4984,33 @@
           "z": null
         },
         "relative_strength": {
-          "raw": 24.69127,
+          "raw": 24.274048,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": 1.5409
+          "z": 2.7014
         },
         "volatility": {
           "raw": 0.0,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": -0.8264
+          "z": -0.8417
         },
         "volume": {
-          "raw": -0.124021,
+          "raw": -0.467376,
           "status": "CONFIRMED",
           "weight": 0.2,
-          "z": -0.2339
+          "z": -1.0513
         }
       },
       "gates": {
         "gamma_positive_when_available": true,
-        "relative_strength": false,
+        "relative_strength": true,
         "volatility_transition": false,
         "volume_absorption": false
       },
-      "score": 58,
-      "tier": null,
-      "updated_at": "2026-12-23T14:00:00-05:00"
+      "score": 67,
+      "tier": "B",
+      "updated_at": "2026-12-29T15:15:00-05:00"
     },
     "GD": {
       "alpha_score": 33.598,
@@ -4950,8 +5142,8 @@
       "updated_at": "2026-08-21T15:30:00-04:00"
     },
     "GEN": {
-      "alpha_score": 11.614,
-      "composite_z": -1.1945,
+      "alpha_score": 63.75,
+      "composite_z": 0.3518,
       "factor_breakdown": {
         "gamma": {
           "raw": null,
@@ -4960,22 +5152,22 @@
           "z": null
         },
         "relative_strength": {
-          "raw": -4.292332,
+          "raw": 6.210293,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": -1.5347
+          "z": -0.235
         },
         "volatility": {
-          "raw": 0.010591,
+          "raw": 1.152967,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": -0.8131
+          "z": 0.5338
         },
         "volume": {
-          "raw": -0.703884,
+          "raw": 1.042978,
           "status": "CONFIRMED",
           "weight": 0.2,
-          "z": -1.2564
+          "z": 0.9589
         }
       },
       "gates": {
@@ -4984,9 +5176,9 @@
         "volatility_transition": false,
         "volume_absorption": false
       },
-      "score": 12,
-      "tier": null,
-      "updated_at": "2026-12-23T14:00:00-05:00"
+      "score": 64,
+      "tier": "B",
+      "updated_at": "2026-12-29T15:15:00-05:00"
     },
     "GILD": {
       "alpha_score": 25.821,
@@ -5067,16 +5259,43 @@
       "updated_at": "2026-09-02T15:15:00-04:00"
     },
     "GM": {
-      "factors": {
-        "clean_structure": 0,
-        "momentum": 14,
-        "price_structure": 0,
-        "relative_volume": 5,
-        "vwap": 18
+      "alpha_score": 19.772,
+      "composite_z": -0.8498,
+      "factor_breakdown": {
+        "gamma": {
+          "raw": null,
+          "status": "UNAVAILABLE",
+          "weight": 0.2,
+          "z": null
+        },
+        "relative_strength": {
+          "raw": 3.580185,
+          "status": "CONFIRMED",
+          "weight": 0.3,
+          "z": -0.6625
+        },
+        "volatility": {
+          "raw": 0.041723,
+          "status": "CONFIRMED",
+          "weight": 0.3,
+          "z": -0.792
+        },
+        "volume": {
+          "raw": -0.592188,
+          "status": "CONFIRMED",
+          "weight": 0.2,
+          "z": -1.2174
+        }
       },
-      "score": 37,
+      "gates": {
+        "gamma_positive_when_available": true,
+        "relative_strength": false,
+        "volatility_transition": false,
+        "volume_absorption": false
+      },
+      "score": 20,
       "tier": null,
-      "updated_at": "2026-08-10T14:45:00-04:00"
+      "updated_at": "2026-12-29T15:15:00-05:00"
     },
     "GNRC": {
       "alpha_score": 73.529,
@@ -5481,8 +5700,8 @@
       "updated_at": "2026-10-13T15:15:00-04:00"
     },
     "HPQ": {
-      "alpha_score": 69.103,
-      "composite_z": 0.4988,
+      "alpha_score": 42.889,
+      "composite_z": -0.1792,
       "factor_breakdown": {
         "gamma": {
           "raw": null,
@@ -5491,22 +5710,22 @@
           "z": null
         },
         "relative_strength": {
-          "raw": 2.754519,
+          "raw": 5.693192,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": -0.3323
+          "z": -0.3191
         },
         "volatility": {
-          "raw": 0.8,
+          "raw": 0.329561,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": 0.8694
+          "z": -0.4486
         },
         "volume": {
-          "raw": 1.170051,
+          "raw": 0.649078,
           "status": "CONFIRMED",
           "weight": 0.2,
-          "z": 1.1895
+          "z": 0.4347
         }
       },
       "gates": {
@@ -5515,9 +5734,9 @@
         "volatility_transition": false,
         "volume_absorption": false
       },
-      "score": 69,
-      "tier": "B",
-      "updated_at": "2026-09-08T15:15:00-04:00"
+      "score": 43,
+      "tier": null,
+      "updated_at": "2026-12-29T15:15:00-05:00"
     },
     "HSIC": {
       "alpha_score": 8.885,
@@ -5961,8 +6180,8 @@
       "updated_at": "2026-10-13T15:15:00-04:00"
     },
     "IRM": {
-      "alpha_score": 84.544,
-      "composite_z": 1.017,
+      "alpha_score": 28.519,
+      "composite_z": -0.5675,
       "factor_breakdown": {
         "gamma": {
           "raw": null,
@@ -5971,22 +6190,22 @@
           "z": null
         },
         "relative_strength": {
-          "raw": 7.698641,
+          "raw": 3.081702,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": -0.2622
+          "z": -0.7436
         },
         "volatility": {
-          "raw": 2.732625,
+          "raw": 0.0,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": 2.5914
+          "z": -0.8417
         },
         "volume": {
-          "raw": 0.334357,
+          "raw": 0.403672,
           "status": "CONFIRMED",
           "weight": 0.2,
-          "z": 0.5744
+          "z": 0.108
         }
       },
       "gates": {
@@ -5995,9 +6214,9 @@
         "volatility_transition": false,
         "volume_absorption": false
       },
-      "score": 85,
-      "tier": "B",
-      "updated_at": "2026-12-23T14:00:00-05:00"
+      "score": 29,
+      "tier": null,
+      "updated_at": "2026-12-29T15:15:00-05:00"
     },
     "IT": {
       "alpha_score": 84.889,
@@ -6090,8 +6309,8 @@
       "updated_at": "2026-09-04T12:15:00-04:00"
     },
     "JBL": {
-      "alpha_score": 93.513,
-      "composite_z": 1.5152,
+      "alpha_score": 76.649,
+      "composite_z": 0.7273,
       "factor_breakdown": {
         "gamma": {
           "raw": null,
@@ -6100,22 +6319,22 @@
           "z": null
         },
         "relative_strength": {
-          "raw": 24.096398,
+          "raw": 7.446762,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": 1.4778
+          "z": -0.034
         },
         "volatility": {
-          "raw": 1.739435,
+          "raw": 1.722238,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": 1.3492
+          "z": 1.213
         },
         "volume": {
-          "raw": 1.040795,
+          "raw": 1.179715,
           "status": "CONFIRMED",
           "weight": 0.2,
-          "z": 1.8201
+          "z": 1.1409
         }
       },
       "gates": {
@@ -6124,9 +6343,9 @@
         "volatility_transition": false,
         "volume_absorption": false
       },
-      "score": 94,
+      "score": 77,
       "tier": "B",
-      "updated_at": "2026-12-23T14:00:00-05:00"
+      "updated_at": "2026-12-29T15:15:00-05:00"
     },
     "JCI": {
       "alpha_score": 78.185,
@@ -6692,9 +6911,43 @@
       "updated_at": "2026-10-13T15:15:00-04:00"
     },
     "MCHP": {
-      "score": 0,
+      "alpha_score": 28.919,
+      "composite_z": -0.5558,
+      "factor_breakdown": {
+        "gamma": {
+          "raw": null,
+          "status": "UNAVAILABLE",
+          "weight": 0.2,
+          "z": null
+        },
+        "relative_strength": {
+          "raw": 5.41195,
+          "status": "CONFIRMED",
+          "weight": 0.3,
+          "z": -0.3648
+        },
+        "volatility": {
+          "raw": 0.4,
+          "status": "CONFIRMED",
+          "weight": 0.3,
+          "z": -0.3645
+        },
+        "volume": {
+          "raw": -0.525842,
+          "status": "CONFIRMED",
+          "weight": 0.2,
+          "z": -1.1291
+        }
+      },
+      "gates": {
+        "gamma_positive_when_available": true,
+        "relative_strength": false,
+        "volatility_transition": false,
+        "volume_absorption": false
+      },
+      "score": 29,
       "tier": null,
-      "updated_at": "2026-08-10T14:45:00-04:00"
+      "updated_at": "2026-12-29T15:15:00-05:00"
     },
     "MCK": {
       "alpha_score": 21.804,
@@ -6814,8 +7067,8 @@
       "updated_at": "2026-08-19T15:30:00-04:00"
     },
     "META": {
-      "alpha_score": 49.18,
-      "composite_z": -0.0206,
+      "alpha_score": 18.412,
+      "composite_z": -0.8998,
       "factor_breakdown": {
         "gamma": {
           "raw": null,
@@ -6824,22 +7077,22 @@
           "z": null
         },
         "relative_strength": {
-          "raw": 8.688553,
+          "raw": 3.588624,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": -0.1572
+          "z": -0.6612
         },
         "volatility": {
-          "raw": 0.444771,
+          "raw": 0.0,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": -0.2701
+          "z": -0.8417
         },
         "volume": {
-          "raw": 0.325407,
+          "raw": -0.687866,
           "status": "CONFIRMED",
           "weight": 0.2,
-          "z": 0.5586
+          "z": -1.3448
         }
       },
       "gates": {
@@ -6848,9 +7101,9 @@
         "volatility_transition": false,
         "volume_absorption": false
       },
-      "score": 49,
+      "score": 18,
       "tier": null,
-      "updated_at": "2026-12-23T14:00:00-05:00"
+      "updated_at": "2026-12-29T15:15:00-05:00"
     },
     "MKC": {
       "alpha_score": 21.13,
@@ -7048,8 +7301,8 @@
       "updated_at": "2026-09-23T13:15:00-04:00"
     },
     "MRNA": {
-      "alpha_score": 81.347,
-      "composite_z": 0.8908,
+      "alpha_score": 53.965,
+      "composite_z": 0.0995,
       "factor_breakdown": {
         "gamma": {
           "raw": null,
@@ -7058,33 +7311,33 @@
           "z": null
         },
         "relative_strength": {
-          "raw": 22.801269,
+          "raw": 2.398617,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": 2.5669
+          "z": -0.8546
         },
         "volatility": {
-          "raw": 1.179819,
+          "raw": 1.052775,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": 0.1734
+          "z": 0.4143
         },
         "volume": {
-          "raw": -0.334727,
+          "raw": 1.11795,
           "status": "CONFIRMED",
           "weight": 0.2,
-          "z": -0.5474
+          "z": 1.0587
         }
       },
       "gates": {
         "gamma_positive_when_available": true,
-        "relative_strength": true,
+        "relative_strength": false,
         "volatility_transition": false,
         "volume_absorption": false
       },
-      "score": 81,
-      "tier": "B",
-      "updated_at": "2026-10-13T15:15:00-04:00"
+      "score": 54,
+      "tier": null,
+      "updated_at": "2026-12-29T15:15:00-05:00"
     },
     "MRSH": {
       "factors": {
@@ -7377,8 +7630,8 @@
       "updated_at": "2026-08-07T15:30:00-04:00"
     },
     "NTAP": {
-      "alpha_score": 76.947,
-      "composite_z": 0.7371,
+      "alpha_score": 32.151,
+      "composite_z": -0.4635,
       "factor_breakdown": {
         "gamma": {
           "raw": null,
@@ -7387,22 +7640,22 @@
           "z": null
         },
         "relative_strength": {
-          "raw": 11.494986,
+          "raw": 9.737663,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": 0.1406
+          "z": 0.3384
         },
         "volatility": {
-          "raw": 1.660627,
+          "raw": 0.06655,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": 1.2506
+          "z": -0.7623
         },
         "volume": {
-          "raw": 0.497155,
+          "raw": -0.592656,
           "status": "CONFIRMED",
           "weight": 0.2,
-          "z": 0.8615
+          "z": -1.218
         }
       },
       "gates": {
@@ -7411,9 +7664,9 @@
         "volatility_transition": false,
         "volume_absorption": false
       },
-      "score": 77,
-      "tier": "B",
-      "updated_at": "2026-12-23T14:00:00-05:00"
+      "score": 32,
+      "tier": null,
+      "updated_at": "2026-12-29T15:15:00-05:00"
     },
     "NTRS": {
       "alpha_score": 24.406,
@@ -7767,8 +8020,8 @@
       "updated_at": "2026-08-21T15:30:00-04:00"
     },
     "P": {
-      "alpha_score": 94.578,
-      "composite_z": 1.6052,
+      "alpha_score": 57.614,
+      "composite_z": 0.192,
       "factor_breakdown": {
         "gamma": {
           "raw": null,
@@ -7777,61 +8030,22 @@
           "z": null
         },
         "relative_strength": {
-          "raw": 34.637148,
+          "raw": 13.208656,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": 4.5022
-        },
-        "volatility": {
-          "raw": 1.108733,
-          "status": "CONFIRMED",
-          "weight": 0.3,
-          "z": 0.0948
-        },
-        "volume": {
-          "raw": -0.27883,
-          "status": "CONFIRMED",
-          "weight": 0.2,
-          "z": -0.4748
-        }
-      },
-      "gates": {
-        "gamma_positive_when_available": true,
-        "relative_strength": true,
-        "volatility_transition": false,
-        "volume_absorption": false
-      },
-      "score": 95,
-      "tier": "B",
-      "updated_at": "2026-10-13T15:15:00-04:00"
-    },
-    "PANW": {
-      "alpha_score": 42.816,
-      "composite_z": -0.1811,
-      "factor_breakdown": {
-        "gamma": {
-          "raw": null,
-          "status": "UNAVAILABLE",
-          "weight": 0.2,
-          "z": null
-        },
-        "relative_strength": {
-          "raw": 17.592016,
-          "status": "CONFIRMED",
-          "weight": 0.3,
-          "z": 0.7876
+          "z": 0.9026
         },
         "volatility": {
           "raw": 0.0,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": -0.8264
+          "z": -0.8417
         },
         "volume": {
-          "raw": -0.369155,
+          "raw": 0.830998,
           "status": "CONFIRMED",
           "weight": 0.2,
-          "z": -0.6662
+          "z": 0.6768
         }
       },
       "gates": {
@@ -7840,9 +8054,48 @@
         "volatility_transition": false,
         "volume_absorption": false
       },
-      "score": 43,
+      "score": 58,
       "tier": null,
-      "updated_at": "2026-12-23T14:00:00-05:00"
+      "updated_at": "2026-12-29T15:15:00-05:00"
+    },
+    "PANW": {
+      "alpha_score": 54.778,
+      "composite_z": 0.1201,
+      "factor_breakdown": {
+        "gamma": {
+          "raw": null,
+          "status": "UNAVAILABLE",
+          "weight": 0.2,
+          "z": null
+        },
+        "relative_strength": {
+          "raw": 13.697124,
+          "status": "CONFIRMED",
+          "weight": 0.3,
+          "z": 0.982
+        },
+        "volatility": {
+          "raw": 0.0,
+          "status": "CONFIRMED",
+          "weight": 0.3,
+          "z": -0.8417
+        },
+        "volume": {
+          "raw": 0.525212,
+          "status": "CONFIRMED",
+          "weight": 0.2,
+          "z": 0.2698
+        }
+      },
+      "gates": {
+        "gamma_positive_when_available": true,
+        "relative_strength": false,
+        "volatility_transition": false,
+        "volume_absorption": false
+      },
+      "score": 55,
+      "tier": null,
+      "updated_at": "2026-12-29T15:15:00-05:00"
     },
     "PAYX": {
       "alpha_score": 45.646,
@@ -8001,8 +8254,8 @@
       "updated_at": "2026-09-30T13:45:00-04:00"
     },
     "PLTR": {
-      "alpha_score": 45.467,
-      "composite_z": -0.1139,
+      "alpha_score": 38.592,
+      "composite_z": -0.29,
       "factor_breakdown": {
         "gamma": {
           "raw": null,
@@ -8011,22 +8264,22 @@
           "z": null
         },
         "relative_strength": {
-          "raw": 13.330403,
+          "raw": 11.311462,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": 1.0183
+          "z": 0.5942
         },
         "volatility": {
-          "raw": 0.40371,
+          "raw": 0.0,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": -0.6843
+          "z": -0.8417
         },
         "volume": {
-          "raw": -0.649683,
+          "raw": -0.269989,
           "status": "CONFIRMED",
           "weight": 0.2,
-          "z": -0.9565
+          "z": -0.7886
         }
       },
       "gates": {
@@ -8035,9 +8288,9 @@
         "volatility_transition": false,
         "volume_absorption": false
       },
-      "score": 45,
+      "score": 39,
       "tier": null,
-      "updated_at": "2026-10-13T15:15:00-04:00"
+      "updated_at": "2026-12-29T15:15:00-05:00"
     },
     "PNC": {
       "alpha_score": 21.187,
@@ -8895,8 +9148,8 @@
       "updated_at": "2026-09-04T12:15:00-04:00"
     },
     "SKYD": {
-      "alpha_score": 38.692,
-      "composite_z": -0.2873,
+      "alpha_score": 43.324,
+      "composite_z": -0.1681,
       "factor_breakdown": {
         "gamma": {
           "raw": null,
@@ -8905,22 +9158,22 @@
           "z": null
         },
         "relative_strength": {
-          "raw": 12.058114,
+          "raw": 14.024923,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": 0.2004
+          "z": 1.0353
         },
         "volatility": {
-          "raw": 0.007065,
+          "raw": 0.0,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": -0.8175
+          "z": -0.8417
         },
         "volume": {
-          "raw": -0.118213,
+          "raw": -0.40099,
           "status": "CONFIRMED",
           "weight": 0.2,
-          "z": -0.2236
+          "z": -0.9629
         }
       },
       "gates": {
@@ -8929,9 +9182,9 @@
         "volatility_transition": false,
         "volume_absorption": false
       },
-      "score": 39,
+      "score": 43,
       "tier": null,
-      "updated_at": "2026-12-23T14:00:00-05:00"
+      "updated_at": "2026-12-29T15:15:00-05:00"
     },
     "SLB": {
       "alpha_score": 12.637,
@@ -9090,16 +9343,43 @@
       "updated_at": "2026-09-04T12:15:00-04:00"
     },
     "STLD": {
-      "factors": {
-        "clean_structure": 0,
-        "momentum": 16,
-        "price_structure": 0,
-        "relative_volume": 15,
-        "vwap": 0
+      "alpha_score": 90.644,
+      "composite_z": 1.3192,
+      "factor_breakdown": {
+        "gamma": {
+          "raw": null,
+          "status": "UNAVAILABLE",
+          "weight": 0.2,
+          "z": null
+        },
+        "relative_strength": {
+          "raw": 6.249621,
+          "status": "CONFIRMED",
+          "weight": 0.3,
+          "z": -0.2286
+        },
+        "volatility": {
+          "raw": 3.158693,
+          "status": "CONFIRMED",
+          "weight": 0.3,
+          "z": 2.9267
+        },
+        "volume": {
+          "raw": 1.246325,
+          "status": "CONFIRMED",
+          "weight": 0.2,
+          "z": 1.2296
+        }
       },
-      "score": 31,
-      "tier": null,
-      "updated_at": "2026-08-11T15:00:00-04:00"
+      "gates": {
+        "gamma_positive_when_available": true,
+        "relative_strength": false,
+        "volatility_transition": false,
+        "volume_absorption": false
+      },
+      "score": 91,
+      "tier": "B",
+      "updated_at": "2026-12-29T15:15:00-05:00"
     },
     "STT": {
       "alpha_score": 35.8,
@@ -9932,6 +10212,45 @@
       "tier": "B",
       "updated_at": "2026-08-21T15:30:00-04:00"
     },
+    "UPS": {
+      "alpha_score": 55.169,
+      "composite_z": 0.1299,
+      "factor_breakdown": {
+        "gamma": {
+          "raw": null,
+          "status": "UNAVAILABLE",
+          "weight": 0.2,
+          "z": null
+        },
+        "relative_strength": {
+          "raw": 1.295904,
+          "status": "CONFIRMED",
+          "weight": 0.3,
+          "z": -1.0339
+        },
+        "volatility": {
+          "raw": 1.425867,
+          "status": "CONFIRMED",
+          "weight": 0.3,
+          "z": 0.8594
+        },
+        "volume": {
+          "raw": 0.909627,
+          "status": "CONFIRMED",
+          "weight": 0.2,
+          "z": 0.7814
+        }
+      },
+      "gates": {
+        "gamma_positive_when_available": true,
+        "relative_strength": false,
+        "volatility_transition": false,
+        "volume_absorption": false
+      },
+      "score": 55,
+      "tier": null,
+      "updated_at": "2026-12-29T15:15:00-05:00"
+    },
     "USB": {
       "alpha_score": 21.685,
       "composite_z": -0.7829,
@@ -10284,8 +10603,8 @@
       "updated_at": "2026-10-08T14:45:00-04:00"
     },
     "VZ": {
-      "alpha_score": 41.332,
-      "composite_z": -0.219,
+      "alpha_score": 28.413,
+      "composite_z": -0.5706,
       "factor_breakdown": {
         "gamma": {
           "raw": null,
@@ -10294,22 +10613,22 @@
           "z": null
         },
         "relative_strength": {
-          "raw": 3.130473,
+          "raw": 2.322211,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": -0.4626
+          "z": -0.867
         },
         "volatility": {
-          "raw": 0.0,
+          "raw": 0.745103,
           "status": "CONFIRMED",
           "weight": 0.3,
-          "z": -0.4453
+          "z": 0.0472
         },
         "volume": {
-          "raw": 0.49914,
+          "raw": -0.468457,
           "status": "CONFIRMED",
           "weight": 0.2,
-          "z": 0.4859
+          "z": -1.0527
         }
       },
       "gates": {
@@ -10318,9 +10637,9 @@
         "volatility_transition": false,
         "volume_absorption": false
       },
-      "score": 41,
+      "score": 28,
       "tier": null,
-      "updated_at": "2026-09-04T12:15:00-04:00"
+      "updated_at": "2026-12-29T15:15:00-05:00"
     },
     "WBD": {
       "alpha_score": 18.62,
